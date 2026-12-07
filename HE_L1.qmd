@@ -69,17 +69,11 @@ Source for the structure of the content: Park, Communication for Health Educatio
 :::
 
 ## What is health education?
-:::: {.columns}
-::: {.column width="60%"}
+
 > "Health education comprises consciously constructed opportunities for learning involving some form of communication designed to improve health literacy, including improving knowledge, and developing life skills which are conducive to individual and community health."
-:::
-::: {.column width="40%"}
-![](images/n3_flashcard_nutrition_education_india.jpg){fig-alt="A health worker holds up a flip-chart card on feeding a baby at six months" height="250"}
-:::
-::::
 
 ::: credit
-Source: @who1998glossary.<br>Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
+Source: @who1998glossary.
 :::
 
 ::: notes
@@ -282,33 +276,43 @@ Clock: 15–16.5 min (cumulative 16.5).
 Park gives four approaches. We take each one, with an Indian case and the evidence.
 :::
 
-## Regulatory approach {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
-- Fast and simple on paper
-- Why it often fails (Park):
-    - the cause of disease cannot be abolished by law
-    - the government cannot force personal choices such as diet or smoking
-    - people must be ready to accept the law
+## Regulatory approach: common examples {.smaller}
+
+| Area | Examples |
+|---|---|
+| Road safety | Mandatory seat belts; helmet laws for drivers and riders |
+| Food and product safety | Food adulteration laws; processed-food labelling rules; bans on unsafe additives |
+| Environment and public health | Pollution control laws; smoke-free public places; compulsory vaccination or disease-control rules in outbreaks |
+| Social and family protection | Child Marriage Restraint Act; PCPNDT Act (regulates prenatal sex determination) |
+
+The approach: change behaviour **by law**. It is fast and simple on paper.
+
+::: credit
+Source: Park, ch. 22, p. 954 [@park_ch22]; examples from lecturer.
+:::
+
+::: notes
+Clock: 16.5–17 min (cumulative 17).
+VERIFY: the Child Marriage Restraint Act (1929) was replaced by the Prohibition of Child Marriage Act, 2006. Park still names the older Act. Say both if a student asks.
+:::
+
+## Regulatory approach: why it often fails {.smaller}
+
+- The cause of disease **cannot be abolished by law**
+- The government **cannot force personal choices** such as diet or smoking
+- People must be **ready to accept** the law
 - Useful in **limited situations**: epidemic control, fairs and festivals
 
 ::: {.callout-important}
 "The coercive approach runs counter to the basic tenet of health education, that is, in health education, we do not force people to change."
 :::
-:::
-::: {.column width="44%"}
-![](images/x_plague_segregation_karachi.jpg){fig-alt="Plague segregation camp of huts, Karachi, 1897" height="190"}
-
-![](images/x_plague_inoculation_bombay.jpg){fig-alt="Inoculation against plague outside a hut, Bombay, c.1897" height="190"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, p. 954 [@park_ch22].<br>Image: Segregation camp, Karachi, 1897. Wellcome Collection, public domain. Image: Clifton & Co., c.1897. Wellcome Collection, public domain.
+Source: Park, ch. 22, p. 954 [@park_ch22].
 :::
 
 ::: notes
-Clock: 16.5–17.5 min (cumulative 17.5).
+Clock: 17–17.5 min (cumulative 17.5).
 Next slide: the example Park uses, the 1976-77 sterilisation drive.
 :::
 
@@ -424,20 +428,14 @@ Park says education alone is insufficient: the target population must also have 
 :::
 
 ## Primary health care approach {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - Starts from the people, with their full **participation** in planning and delivery
 - Based on community involvement and intersectoral coordination
 - Goal: people become **self-reliant** in matters of health
 - Health workers help people identify problems and find workable solutions
-:::
-::: {.column width="44%"}
-![](images/n3_asha_anm_weekly_meeting_telangana.jpg){fig-alt="Women health workers at a weekly meeting on a village veranda, Telangana" height="300"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, p. 955 [@park_ch22].<br>Image: Hemanth.Wiki2025, CC BY-SA 4.0, via Wikimedia Commons.
+Source: Park, ch. 22, p. 955 [@park_ch22].
 :::
 
 ::: notes
@@ -490,20 +488,14 @@ Webb and Sheeran: mostly high-income, many not health-specific. Albarracin: pool
 :::
 
 ## Medical model {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - Health education grew out of the biomedical view: give people the scientific facts and they will act
 - Interested in disease as defined by the doctor
 - Social, cultural and psychological factors were thought to matter little
 - It did **not bridge the gap** between knowledge and behaviour
-:::
-::: {.column width="44%"}
-![](images/n2_poster_leprosy_india_be_vigilant.jpg){fig-alt="1950s Indian leprosy poster with the text 'Be vigilant'" height="400"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, "Models of health education" [@park_ch22].<br>Image: Hind Kusht Nivaran Sangh, c.1950s / Wellcome Collection, CC BY 4.0.
+Source: Park, ch. 22, "Models of health education" [@park_ch22].
 :::
 
 ::: notes
@@ -533,20 +525,14 @@ Awareness alone is "not of much value unless it leads to motivation" (Park).
 :::
 
 ## Social intervention model {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - The person is not the only target: the **social environment** shapes behaviour
 - People often do not try something new until it is **approved by their group**
 - Example in Park: adoption of vasectomy or loop insertion is easier with group support
 - Effective plans use **all** the ways to change behaviour and recognise that the approach differs by behaviour
-:::
-::: {.column width="44%"}
-![](images/n3_health_awareness_camp_women_ap.jpg){fig-alt="A health awareness camp for women and adolescent girls in a classroom, Andhra Pradesh" height="300"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, p. 956 [@park_ch22].<br>Image: Nutansai, CC BY-SA 4.0, via Wikimedia Commons.
+Source: Park, ch. 22, p. 956 [@park_ch22].
 :::
 
 ::: notes
@@ -706,21 +692,15 @@ Park lists 12. We group them in four slides.
 :::
 
 ## Principles 1 to 3: credibility, interest, participation {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - **Credibility:** people must trust the source. No action follows without confidence in the communicator
 - **Interest:** teach what people feel they need. "Take care of your health" interests no one. About felt needs, not slogans
 - **Participation:** involve people in finding problems and planning solutions. "A high degree of participation creates a sense of involvement"
 
 [How can you invite participation in an antenatal clinic?]{.important}
-:::
-::: {.column width="44%"}
-![](images/x_smallpox_field_workers_village.jpg){fig-alt="Field workers talk with villagers during smallpox case search in India" height="300"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, pp. 957–958 [@park_ch22].<br>Image: CDC / PHIL #30542, public domain.
+Source: Park, ch. 22, pp. 957–958 [@park_ch22].
 :::
 
 ::: notes
@@ -772,20 +752,14 @@ Clock: 44–45.5 min (cumulative 45.5).
 :::
 
 ## Principles 9 to 12 {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - **Setting an example:** a doctor who smokes will not convince a patient to quit
 - **Good human relations:** information is shared most easily where there is a good relationship
 - **Feedback:** the educator changes message and channel in light of the audience's response
 - **Leaders:** teachers, headmen, local leaders carry the message; they are agents of change
-:::
-::: {.column width="44%"}
-![](images/x_smallpox_house_search_briefing.jpg){fig-alt="A field epidemiologist briefs village volunteers before a house-to-house search" height="300"}
-:::
-::::
 
 ::: credit
-Source: Park, ch. 22, p. 958 [@park_ch22].<br>Image: CDC / PHIL #30529, public domain.
+Source: Park, ch. 22, p. 958 [@park_ch22].
 :::
 
 ::: notes

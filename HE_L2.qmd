@@ -26,20 +26,10 @@ SAY: "Last time we asked why knowing does not become doing. Today we ask what th
 :::
 
 ## Question
-:::: {.columns}
-::: {.column width="56%"}
+
 Think of the last time a doctor explained something to you.
 
 [How much of it do you remember?]{.important}
-:::
-::: {.column width="44%"}
-![](images/n2_india_home_visit_pregnant_woman.jpg){fig-alt="A health worker with a notebook talks to a pregnant woman outside her home in rural India" height="330"}
-:::
-::::
-
-::: credit
-Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
-:::
 
 ::: notes
 Clock: 1–2.5 min (cumulative 2.5).
@@ -262,20 +252,6 @@ Source: Park, ch. 22, p. 951 [@park_ch22].
 ::: notes
 Clock: 15–16.5 min (cumulative 16.5).
 This lecture is itself one-way unless you answer the show-of-hands questions. Say so.
-:::
-
-## One-way talk in a village
-
-![](images/n2_india_slum_poster_breastfeeding_talk.jpg){fig-alt="Men in suits hold up a Hindi poster in front of villagers and speak from notes" height="340"}
-
-A one-way message: the speaker reads from notes and holds up a poster.
-
-::: credit
-Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
-:::
-
-::: notes
-Picture slide. No added time (take it from the slide before).
 :::
 
 ## Verbal, non-verbal, visual {.smaller}
@@ -610,20 +586,10 @@ VERIFY: Ilic 2013 and Ghosh 2006 were abstract-checked only; Ghosh 2006 title an
 :::
 
 ## Mass media campaigns: the evidence {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
+
 - **Lancet review:** campaigns can change behaviour across large populations, especially when **services, community programmes and supportive policy** are available. Longer, better-funded campaigns do better [@wakefield2010]
 - **Review of reviews (six topics):** evidence is **mixed**. Campaigns can reduce sedentary behaviour, influence sexual health and help smoking cessation; tobacco campaigns are cost-effective; longer, more intense campaigns work better [@stead2019]
 - Park's claim that face-to-face beats mass media: **no review we found tests this directly**
-:::
-::: {.column width="44%"}
-![](images/n3_pulse_polio_day_gwalior_2014.jpg){fig-alt="A woman gives polio drops to a child as parents and officials crowd round on Pulse Polio day, Gwalior, 2014" height="300"}
-:::
-::::
-
-::: credit
-Image: Shobhit Gosain, CC BY-SA 3.0, via Wikimedia Commons.
-:::
 
 ::: notes
 Clock: 42.5–44 min (cumulative 44).
