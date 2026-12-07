@@ -34,6 +34,12 @@ Three months later, nothing has changed.
 
 [Why?]{.important}
 
+![](images/d_question_gap.png){fig-alt="Diagram: told clearly to cut down sugar and walk daily, then a question mark, then three months later nothing has changed" width="85%"}
+
+::: credit
+Diagram: lecturer's drawing.
+:::
+
 ::: notes
 Clock: 1–2 min (cumulative 2).
 Show of hands: "Who has been told by a doctor to change a habit and did not?" Take two or three answers: forgot, could not afford, no time, did not believe it, family cooks the food.
@@ -68,12 +74,18 @@ Clock: 3.5–5 min (cumulative 5).
 Source for the structure of the content: Park, Communication for Health Education (ch. 22), plus evidence added from the literature review in docs/literature-review.md.
 :::
 
-## What is health education?
-
+## What is health education? {.smaller}
+:::: {.columns}
+::: {.column width="56%"}
 > "Health education comprises consciously constructed opportunities for learning involving some form of communication designed to improve health literacy, including improving knowledge, and developing life skills which are conducive to individual and community health."
+:::
+::: {.column width="44%"}
+![](images/n3_health_awareness_camp_women_ap.jpg){fig-alt="A woman speaks to seated women and girls in a classroom; a banner reads Health Awareness Camp for Women and Adolescent Girls" height="250"}
+:::
+::::
 
 ::: credit
-Source: @who1998glossary.
+Source: @who1998glossary.<br>Image: Nutansai, CC BY-SA 4.0, via Wikimedia Commons (Andhra Pradesh, 2013).
 :::
 
 ::: notes
@@ -428,14 +440,20 @@ Park says education alone is insufficient: the target population must also have 
 :::
 
 ## Primary health care approach {.smaller}
-
+:::: {.columns}
+::: {.column width="56%"}
 - Starts from the people, with their full **participation** in planning and delivery
 - Based on community involvement and intersectoral coordination
 - Goal: people become **self-reliant** in matters of health
 - Health workers help people identify problems and find workable solutions
+:::
+::: {.column width="44%"}
+![](images/d_phc_community.png){fig-alt="Diagram: community at the centre, with participation, several sectors working together, and self-reliance" height="260"}
+:::
+::::
 
 ::: credit
-Source: Park, ch. 22, p. 955 [@park_ch22].
+Source: Park, ch. 22, p. 955 [@park_ch22].<br>Image: Diagram: lecturer's drawing, after Park.
 :::
 
 ::: notes
@@ -488,14 +506,20 @@ Webb and Sheeran: mostly high-income, many not health-specific. Albarracin: pool
 :::
 
 ## Medical model {.smaller}
-
+:::: {.columns}
+::: {.column width="56%"}
 - Health education grew out of the biomedical view: give people the scientific facts and they will act
 - Interested in disease as defined by the doctor
 - Social, cultural and psychological factors were thought to matter little
 - It did **not bridge the gap** between knowledge and behaviour
+:::
+::: {.column width="44%"}
+![](images/d_medical_model.png){fig-alt="Diagram: doctor gives facts, person knows the facts, then a gap before the person acts" height="250"}
+:::
+::::
 
 ::: credit
-Source: Park, ch. 22, "Models of health education" [@park_ch22].
+Source: Park, ch. 22, "Models of health education" [@park_ch22].<br>Image: Diagram: lecturer's drawing.
 :::
 
 ::: notes
@@ -525,14 +549,20 @@ Awareness alone is "not of much value unless it leads to motivation" (Park).
 :::
 
 ## Social intervention model {.smaller}
-
+:::: {.columns}
+::: {.column width="56%"}
 - The person is not the only target: the **social environment** shapes behaviour
 - People often do not try something new until it is **approved by their group**
 - Example in Park: adoption of vasectomy or loop insertion is easier with group support
 - Effective plans use **all** the ways to change behaviour and recognise that the approach differs by behaviour
+:::
+::: {.column width="44%"}
+![](images/ct_self_help_group_maharashtra.jpg){fig-alt="Women in matching saris sit in a circle on a mat; one speaks into a microphone" height="250"}
+:::
+::::
 
 ::: credit
-Source: Park, ch. 22, p. 956 [@park_ch22].
+Source: Park, ch. 22, p. 956 [@park_ch22].<br>Image: Ganesh Dhamodkar, CC BY 4.0, via Wikimedia Commons (self-help group, Maharashtra).
 :::
 
 ::: notes
