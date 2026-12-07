@@ -1,0 +1,32 @@
+/* Minimal teaching-deck house stylesheet — keep it this small.
+   Logo placement + inline accent emphasis + white headings on dark slides.
+   Do NOT add font imports, colour palettes, themes, or gradient boxes. */
+
+/* logo top-left */
+.reveal .slide-logo {
+  display: block;
+  position: fixed;
+  bottom: unset !important;
+  right: unset !important;
+  top: 5px;
+  left: 12px;
+  height: 100px !important;
+  width: auto !important;
+  max-width: unset !important;
+  max-height: unset !important;
+}
+
+.important { color: #800000; /* accent colour - set to taste */ }
+
+.inverse h1, .inverse h2, .inverse p, .inverse li { color: white; }
+
+/* source line at bottom of a slide */
+.reveal .credit {
+  position: absolute;
+  bottom: 0.4em;
+  left: 0;
+  font-size: 0.42em;
+  color: #6b6b6b;
+  font-style: italic;
+}
+.reveal #refs { font-size: 0.5em; }

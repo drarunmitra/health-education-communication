@@ -1,0 +1,846 @@
+---
+title: "Communication in Clinical and Public Health Practice"
+subtitle: "What to say, and how, so that people act on it"
+author: "Dr. Arun Mitra Peddireddy <br> Community & Family Medicine, AIIMS Bibinagar"
+date: today
+format:
+  revealjs:
+    slide-number: true
+    logo: logo.png
+    footer: "MBBS Phase III · Health Education and Communication · Lecture 2"
+    css: style.css
+    embed-resources: true
+bibliography: references.bib
+link-citations: true
+---
+
+## Lecture 1 and today
+
+**Lecture 1 ended on:** knowledge is necessary but not sufficient. Laws and services need education. Education needs services and felt needs.
+
+**Today:** how to **communicate** so that the message is understood, trusted and acted on: in the consulting room, in a group and through the media.
+
+::: notes
+Clock: 0–1 min (cumulative 1).
+SAY: "Last time we asked why knowing does not become doing. Today we ask what the doctor can do about it, in the room and in the community."
+:::
+
+## Question
+:::: {.columns}
+::: {.column width="56%"}
+Think of the last time a doctor explained something to you.
+
+[How much of it do you remember?]{.important}
+:::
+::: {.column width="44%"}
+![](images/n2_india_home_visit_pregnant_woman.jpg){fig-alt="A health worker with a notebook talks to a pregnant woman outside her home in rural India" height="330"}
+:::
+::::
+
+::: credit
+Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
+:::
+
+::: notes
+Clock: 1–2.5 min (cumulative 2.5).
+Show of hands: "Remembered most of it? About half? Very little?" Most hands go to half or little.
+Do not explain yet. Return at the teach-back slide.
+:::
+
+## By the end of today, you will be able to
+
+1. **Describe** the communication process, types, functions and barriers
+2. **Demonstrate** open questions, teach-back and breaking bad news (SPIKES)
+3. **Use** brief counselling (5As, motivational interviewing) for one lifestyle behaviour
+4. **Choose** individual, group or mass methods for an audience, and **judge** a public message
+
+::: notes
+Clock: 2.5–4 min (cumulative 4).
+Read the objectives aloud.
+:::
+
+## Plan of the hour
+
+| Minutes | Block |
+|---|---|
+| 5–15 | Process, barriers and the message |
+| 15–22 | Types and functions of communication |
+| 22–37 | Doctor–patient communication |
+| 37–47 | Group and mass methods |
+| 47–55 | Risk communication and misinformation |
+| 55–60 | Take Home Message |
+
+::: notes
+Clock: 4–5 min (cumulative 5).
+Content base: Park, Communication for Health Education (ch. 22), plus evidence from docs/literature-review.md.
+:::
+
+## The communication process {.smaller}
+
+![](images/d_communication_process.png){fig-alt="Communication process: sender, message, channel, receiver, with feedback returning to the sender, and the receiver moving from awareness to adoption" width="92%"}
+
+The receiver moves from **awareness** to **interest**, **evaluation** and **adoption**.
+
+::: credit
+Source: Park, ch. 22, Fig. 1 [@park_ch22]. Diagram: lecturer's redrawing.
+:::
+
+::: notes
+Clock: 5–6.5 min (cumulative 6.5).
+Park's Fig. 1 is from the lecturer's copy; redraw it for the slide rather than copying the page.
+:::
+
+## Sender and receiver {.smaller}
+
+**The sender must know:** the objective, the audience (interests, needs), the message, the channels, and their own abilities and limits. The message carries the sender's authority, knowledge and prestige.
+
+**The receiver (audience)** can be one person or a group:
+
+- **Controlled** audience: held together by a common interest (a class); homogeneous
+- **Uncontrolled** audience: gathered by curiosity (a street crowd); a harder challenge
+
+The more homogeneous the audience, the greater the chance of effective communication.
+
+::: credit
+Source: Park, ch. 22, p. 950 [@park_ch22].
+:::
+
+::: notes
+Clock: 6.5–7.5 min (cumulative 7.5).
+:::
+
+## A good message {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+- In line with the objective
+- Meaningful
+- Based on **felt needs**
+- Clear and understandable
+- Specific and accurate
+:::
+::: {.column width="50%"}
+- Timely and adequate
+- Fitting the audience
+- Interesting
+- Culturally and socially appropriate
+:::
+::::
+
+"Transmitting the right message to the right people at the right time is a crucial factor in successful communication."
+
+::: credit
+Source: Park, ch. 22, p. 951 [@park_ch22].
+:::
+
+::: notes
+Clock: 7.5–9 min (cumulative 9).
+We use this list again in the last block, to judge a public message.
+:::
+
+## Channels {.smaller}
+
+| Channel | Strength | Limit |
+|---|---|---|
+| **Interpersonal** (face to face) | Personal, direct, persuasive; two-way | Reaches few people |
+| **Mass media** (radio, TV, print) | Reaches many quickly | One-way; feedback is poor; weak at changing established behaviour |
+| **Folk media** (nautanki, burrakatha, harikatha) | Close to local culture | Needs local artists and content |
+
+Effective communication seldom comes from one method. **Combine** methods.
+
+::: credit
+Source: Park, ch. 22, pp. 951–952 [@park_ch22].
+:::
+
+::: notes
+Clock: 9–10 min (cumulative 10).
+Park states interpersonal is superior for motivation; no review we found compares the two directly (see slide on mass media evidence).
+:::
+
+## Barriers to communication {.smaller}
+
+| Type | Examples |
+|---|---|
+| **Physiological** | Difficulty in hearing or expression |
+| **Psychological** | Emotional disturbance; limits in comprehension; language |
+| **Environmental** | Noise, congestion |
+| **Cultural** | Illiteracy, customs, beliefs, class, language differences, urban-rural gaps |
+
+"Even when health services are readily available, the social and cultural barriers can present serious problems."
+
+::: credit
+Source: Park, ch. 22, p. 952 [@park_ch22].
+:::
+
+::: notes
+Clock: 10–11.5 min (cumulative 11.5).
+Show of hands: "Which barrier do you meet most in OPD?"
+:::
+
+## Language, literacy and family: barriers in Indian practice {.smaller}
+:::: {.columns}
+::: {.column width="62%"}
+- Among 146 ICU trainees in India: only about **50%** had formal communication training. Barriers named: **family's education level** (78.76%) and **language** (43.15%) [@havaldar2025]
+- Low health literacy is linked to worse ability to **interpret labels and health messages**, more hospitalisation and less screening (96 studies, mostly US) [@berkman2011]
+- In 22 studies, **51.2%** of TB patients had limited health literacy [@chauhan2024]
+
+::: {.callout-note appearance="simple"}
+These are surveys and observational reviews: they show association, not proof that training fixes it.
+:::
+:::
+::: {.column width="38%"}
+![](images/n3_wall_painting_immunisation_schedule_kannada.jpg){fig-alt="A wall painting of the immunisation schedule in Kannada at a health facility" height="220"}
+:::
+::::
+
+::: credit
+Image: Prashanthns, CC BY-SA 3.0, via Wikimedia Commons.
+:::
+
+::: notes
+Clock: 11.5–13 min (cumulative 13).
+Havaldar 2025: survey of ICU trainees, abstract read. Berkman: observational. Chauhan: not India only.
+:::
+
+## Plain language {.smaller}
+
+| What the doctor said | What the patient heard | Plain version |
+|---|---|---|
+| "One teaspoonful three times a day" | A village woman had never seen a teaspoon | "Take one small spoon of this medicine in the morning, afternoon and night" (and show the spoon) |
+| "Cut down starchy foods" | A patient with diabetes did not know what starchy foods are | "Eat less rice, chapati, potato and sweets" |
+| "Take it after meals" | Unclear which meals | "Take it after breakfast and after dinner" |
+
+::: credit
+Rows 1 and 2: Park, ch. 22, p. 958 [@park_ch22]. Row 3 and plain versions: lecturer's examples.
+:::
+
+::: notes
+Clock: 13–14.5 min (cumulative 14.5).
+Ask a student to rewrite one instruction in Telugu or Hindi in plain words. Show of hands to vote on which version is clearest.
+:::
+
+## Feedback
+
+- Feedback is the flow of information **from** the audience **to** the sender
+- In face-to-face talk it is **immediate**; in mass media it is **slow** (polls, surveys, interviews)
+- Feedback lets the sender change the message and the channel
+
+::: credit
+Source: Park, ch. 22, p. 951 [@park_ch22].
+:::
+
+::: notes
+Clock: 14.5–15 min (cumulative 15).
+Leads to teach-back, the doctor's feedback tool.
+:::
+
+## One-way and two-way communication {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+**One-way** (didactic, as in a lecture)
+
+- Knowledge is imposed
+- Learning is authoritative
+- Little participation
+- No feedback
+- Does not influence behaviour (Park)
+:::
+::: {.column width="50%"}
+**Two-way** (Socratic)
+
+- Audience asks, adds ideas and opinions
+- Learning is active and "democratic"
+- More likely to influence behaviour
+:::
+::::
+
+::: credit
+Source: Park, ch. 22, p. 951 [@park_ch22].
+:::
+
+::: notes
+Clock: 15–16.5 min (cumulative 16.5).
+This lecture is itself one-way unless you answer the show-of-hands questions. Say so.
+:::
+
+## One-way talk in a village
+
+![](images/n2_india_slum_poster_breastfeeding_talk.jpg){fig-alt="Men in suits hold up a Hindi poster in front of villagers and speak from notes" height="340"}
+
+A one-way message: the speaker reads from notes and holds up a poster.
+
+::: credit
+Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
+:::
+
+::: notes
+Picture slide. No added time (take it from the slide before).
+:::
+
+## Verbal, non-verbal, visual {.smaller}
+
+- **Verbal:** word of mouth, persuasive; may carry hidden meanings
+- **Non-verbal:** gestures, posture, facial expression, staring, silence; "silence can speak louder than words"
+- **Visual:** charts, graphs, pictograms, maps, posters
+- **Formal and informal:** formal follows lines of authority; the informal network (gossip) may be more active when formal channels fail
+
+::: credit
+Source: Park, ch. 22, pp. 951–952 [@park_ch22].
+:::
+
+::: notes
+Clock: 16.5–18 min (cumulative 18).
+Ask: "What does a doctor who keeps typing say, without words?"
+:::
+
+## Functions of health communication {.smaller}
+
+| | Function | | Function |
+|---|---|---|---|
+| 1 | Information | 5 | Counselling |
+| 2 | Education | 6 | Raising morale |
+| 3 | Motivation | 7 | Health development |
+| 4 | Persuasion | 8 | Organisation |
+
+- Information alone does not change behaviour; people often decide after much thought and several contacts
+- Motivation may diminish with time. Programmes work best for people with strong motivation, such as patients with chronic illness or facing surgery or childbirth
+
+::: credit
+Source: Park, ch. 22, pp. 952–953 [@park_ch22].
+:::
+
+::: notes
+Clock: 18–20 min (cumulative 20).
+:::
+
+## Persuasion, manipulation and counselling {.smaller}
+
+- **Persuasion:** a conscious attempt to influence beliefs and behaviour **without force**. More effective than coercion
+- When persuasion is used to **manipulate**, it becomes propaganda
+- **Counselling** helps people understand and deal with problems. It is different from **advising**: it implies **choice**, not force
+- A counsellor can: give information, gain trust, listen sympathetically, respond to feelings, help people resolve problems
+
+::: credit
+Source: Park, ch. 22, p. 953 [@park_ch22].
+:::
+
+::: notes
+Clock: 20–22 min (cumulative 22).
+Show of hands: "Do you advise or counsel most of the time?"
+:::
+
+## Why teach communication skills? {.smaller}
+
+- A scoping review of 150 articles found communication skills training gives greater **confidence**, better diagnostic ability, better clinical management, greater **patient satisfaction** and **treatment compliance** [@venktaramana2022]
+- In India, communication has long been taught little: in one study, "traditional medical teaching in India does not address communication skills"
+- Skills are learned by **doing**: in a randomised study of 388 third-year students, role-play with standardised patients beat a conventional lecture on skills such as open and closed questions [@geoffroy2020]
+
+::: {.callout-note appearance="simple"}
+That is why this class has a demonstration.
+:::
+
+::: notes
+Clock: 22–23 min (cumulative 23).
+Geoffroy 2020 is from France; abstract read. Indian quote is from Choudhary and Gupta 2015 (48 students, pre-post, no control); abstract read; not in bib; VERIFY before using on a slide.
+Venktaramana 2022: abstract read.
+:::
+
+## Open questions and listening {.smaller}
+
+| Do | Instead of |
+|---|---|
+| "Tell me about your cough." | "Is the cough dry?" (closed) |
+| Pause. Let the patient finish | Interrupting within the first seconds |
+| Invite: "Is there anything else?" | Closing the visit |
+| Respond to feelings: "That sounds worrying." | Moving on |
+
+The RCT measured these skills (open and closed questions, encouraging responses, inviting clarification, encouraging emotions, managing time) with a modified Calgary-Cambridge scale [@geoffroy2020].
+
+::: notes
+Clock: 23–24 min (cumulative 24).
+Dos and instead-ofs are the lecturer's examples. The skills in the last line come from the RCT abstract.
+:::
+
+## Teach-back {.smaller}
+
+![](images/d_teach_back.png){fig-alt="Teach-back loop: explain in plain words, patient says it back, re-explain if wrong, check again" width="95%"}
+
+Ask: "So that I know I explained it well, tell me how you will take this medicine."
+
+::: {.callout-note appearance="simple"}
+Do not ask "Do you understand?" People say yes. If the patient gets it wrong, the explanation failed.
+:::
+
+::: credit
+Diagram: lecturer's drawing.
+:::
+
+::: notes
+Clock: 24–26 min (cumulative 26).
+VERIFY: the four steps are standard teaching practice, not checked in this review.
+Return to the opening question: teach-back is a way to give each patient a chance to remember more.
+:::
+
+## Teach-back: what the evidence says {.smaller}
+
+- **19 of 20** studies found teach-back effective, from knowledge recall to readmissions (vote counting, studies of moderate quality) [@talevski2020]
+- A newer meta-analysis of **18 RCTs** (1,985 people): **no clear pattern for knowledge**; higher self-efficacy (very low certainty) and higher self-reported, short-term adherence (SMD 1.04, 95% CI 0.45 to 1.64; low certainty) [@vick2026]
+- No Indian trial found
+
+[Promising and cheap, but the evidence is weaker than it sounds.]{.important}
+
+::: notes
+Clock: 26–27 min (cumulative 27).
+Vick 2026: abstract only read (PMID 42693371, e-pub September 2026). Self-efficacy SMD 2.40 (95% CI 0.37 to 4.44) with very wide interval; do not put the 2.40 on a slide without the caveat.
+:::
+
+## Breaking bad news: SPIKES {.smaller}
+
+| Step | Meaning |
+|---|---|
+| **S**etting | Private place; sit down; plan who should be there |
+| **P**erception | Ask what the patient already knows |
+| **I**nvitation | Ask how much they want to be told |
+| **K**nowledge | Give the news in small, plain pieces |
+| **E**motions | Respond to feelings |
+| **S**trategy and summary | Plan next steps; summarise |
+
+::: notes
+Clock: 27–29 min (cumulative 29).
+VERIFY: the six steps are standard teaching content, not checked in this review (the review checked only the evidence).
+In many Indian families, relatives ask doctors not to tell the patient. No peer-reviewed Indian source on family-centred disclosure was found; discuss it as a question, do not state it as a finding.
+:::
+
+## SPIKES: evidence and Indian gaps {.smaller}
+
+- A systematic review of 37 publications: SPIKES training was associated with better learner **satisfaction, knowledge and performance**. No study measured **patient** outcomes [@mahendiran2023]
+- In India (146 ICU trainees): only about **half** had formal communication training; SPIKES was named by **14%** [@havaldar2025]
+
+::: {.callout-note appearance="simple"}
+Evidence is about what **learners** gain, not whether patients are better off.
+:::
+
+::: notes
+Clock: 29–30 min (cumulative 30).
+Mahendiran: unit is publications (37), not studies. Havaldar: abstract read.
+:::
+
+## Demonstration {.smaller}
+
+Faculty and two student volunteers. Watch for the checklist.
+
+| Look for | Seen? |
+|---|---|
+| Opened with an open question | |
+| Used plain words | |
+| Asked the patient to say it back (teach-back) | |
+| Responded to a feeling | |
+| Summarised the plan | |
+
+::: notes
+Clock: 30–33 min (cumulative 33).
+Run: Scene 1 (1.5 min): faculty plays a rushed doctor explaining a new hypertension drug with jargon, to a student volunteer as patient. Scene 2 (1.5 min): same, with open question, plain words, teach-back.
+Stop 20 seconds after each scene.
+No think-pair-share. Use show of hands.
+:::
+
+## Demonstration: debrief {.smaller}
+
+Show of hands:
+
+- Which scene did you trust more?
+- Which one would you remember afterwards?
+- In which scene did the patient speak more?
+
+[In the second scene, the doctor spent about the same time but listened more.]{.important}
+
+::: notes
+Clock: 33–34 min (cumulative 34).
+Ask the volunteer patient what was different. Ask them to say back the instructions from Scene 2. If they miss a part, say: "That part was my explanation failing, not your memory."
+:::
+
+## Counselling and the 5As {.smaller}
+
+| Step | In the consulting room |
+|---|---|
+| **A**sk | Ask about tobacco use at every visit |
+| **A**dvise | Advise to quit, clearly and in a personal way |
+| **A**ssess | Assess readiness to make a quit attempt |
+| **A**ssist | Help with the attempt |
+| **A**rrange | Arrange follow-up |
+
+For those not ready: **5Rs**: Relevance, Risks, Rewards, Roadblocks, Repetition.
+
+::: credit
+Source: National Tobacco Control Programme (TB-Tobacco framework) [@ntcp_5a].
+:::
+
+::: notes
+Clock: 34–35 min (cumulative 35).
+Only the NTCP flow chart was read; the WHO toolkit (2014) and NTCP doctor manuals not opened. VERIFY before class.
+:::
+
+## Brief advice: how much does it help? {.smaller}
+
+- Cochrane review, 42 trials, over 31,000 smokers: brief advice from a physician raised quitting, relative risk **1.66** (95% CI 1.42 to 1.94)
+- Assuming 2 to 3% quit unaided, brief advice adds a further **1 to 3 percentage points**
+
+[Small for one patient. Large across a clinic of thousands.]{.important}
+
+::: credit
+Source: @stead2013.
+:::
+
+::: notes
+Clock: 35–36 min (cumulative 36).
+Give both numbers: the relative risk sounds big; the absolute gain is small. Abstinence at 6 months or longer.
+:::
+
+## Motivational interviewing {.smaller}
+
+A style of counselling for people who are **unsure** about changing. The doctor draws out the patient's own reasons.
+
+- **O**pen questions, **A**ffirmations, **R**eflective listening, **S**ummaries
+- 48 trials, 9,618 participants in medical settings: odds ratio **1.55** (95% CI 1.40 to 1.71): a modest advantage; works in **brief consultations** [@lundahl2013]
+- 72 trials: effect in about three of four; 15-minute encounters worked in 64% [@rubak2005]
+
+::: notes
+Clock: 36–37 min (cumulative 37).
+The OR of 1.55 belongs to Lundahl only; Rubak has no pooled OR. VERIFY: OARS is standard teaching content, not checked in this review.
+Show of hands: "Who has told a patient what to do, and got an argument?" Good lead-in: MI avoids the argument.
+:::
+
+## Three ways to reach people {.smaller}
+
+| Individual | Group | Mass |
+|---|---|---|
+| Personal contact | Lectures, demonstrations | Television, radio |
+| Home visits | Group discussion | Newspapers |
+| Personal letters | Panel, symposium, workshop | Printed material, posters |
+| | Role play, seminars | Folk methods, exhibitions, internet |
+
+Choose by objective, audience and budget. A **combination** is usually needed.
+
+::: credit
+Source: Park, ch. 22, Fig. 3 [@park_ch22].
+:::
+
+::: notes
+Clock: 37–38 min (cumulative 38).
+:::
+
+## Mass media and personal communication {.smaller}
+
+| Mass media | Personal communication |
+|---|---|
+| Reaches the widest population | Warmth and knowledge of communication |
+| Gets public attention | Chance to ask questions, express fears |
+| Supports concentrated programmes (for a week or month) | Can bring change in habits when discussion gives reasons |
+| More effective among those with above-average education | More influential among average and below-average education |
+
+::: credit
+Source: Park, ch. 22, Table 2 [@park_ch22].
+:::
+
+::: notes
+Clock: 38–39.5 min (cumulative 39.5).
+Park's table is a textbook summary. The evidence slides that follow test some of it.
+:::
+
+## Group methods {.smaller}
+
+| Method | Key rule (Park) |
+|---|---|
+| Lecture ("chalk and talk") | Group of 30 or fewer; 15 to 20 minutes |
+| Demonstration | "Seeing is believing"; high value for ORS, hand-pump, latrine |
+| Group discussion | 6 to 12 members, seated in a circle; a leader and a recorder |
+| Panel | 4 to 8 qualified people and a chairman |
+| Role play | About 25 people; followed by discussion |
+
+Group discussion suits long-term change (stopping smoking, weight reduction) because the group binds each member.
+
+::: credit
+Source: Park, ch. 22, pp. 960–961 [@park_ch22].
+:::
+
+::: notes
+Clock: 39.5–41 min (cumulative 41).
+:::
+
+## A cloth poster demonstration for a small group
+
+![](images/n2_india_leprosy_selfcare_poster_demo.jpg){fig-alt="A health worker shows two men a cloth poster on daily self-inspection" height="340"}
+
+A health worker shows two men a cloth poster on daily self-inspection.
+
+::: credit
+Image: The Leprosy Mission International / Wellcome Collection, CC BY 4.0.
+:::
+
+::: notes
+Picture slide. No added time (take it from the slide before).
+:::
+
+## Posters and folk media {.smaller}
+:::: {.columns}
+::: {.column width="62%"}
+- **Posters** (Park): short, simple, changed often; indiscriminate pasting "serves no other useful purpose than covering the wall"
+- A review of 15 studies: **no study** compared posters with other educational methods; knowledge transfer was greatest when posters were combined with other methods [@ilic2013]
+- **Folk theatre**, malaria, Karnataka: knowledge and attitudes improved in exposed people; immediate behaviour change "did not improve as much as expected" (comparison at 2 months, not randomised) [@ghosh2006]
+
+::: {.callout-note appearance="simple"}
+Indian evidence on folk media is small and uncontrolled. Knowledge changes more easily than behaviour.
+:::
+:::
+::: {.column width="38%"}
+![](images/n3_poppet_show_health_dept_assam_2013.jpg){fig-alt="A puppet show on a health insurance scheme with a crowd of children, Assam, 2013" height="140"}
+
+![](images/n2_poster_leprosy_india_curable.jpg){fig-alt="1950s Indian poster: leprosy is curable, take treatment early" height="140"}
+:::
+::::
+
+::: credit
+Image: PIB, Govt of India, Darrang, Assam, 2013 (GODL-India). Image: Hind Kusht Nivaran Sangh, c.1950s / Wellcome Collection, CC BY 4.0.
+:::
+
+::: notes
+Clock: 41–42.5 min (cumulative 42.5).
+VERIFY: Ilic 2013 and Ghosh 2006 were abstract-checked only; Ghosh 2006 title and volume not confirmed. No puppet-show evidence was found.
+:::
+
+## Mass media campaigns: the evidence {.smaller}
+:::: {.columns}
+::: {.column width="56%"}
+- **Lancet review:** campaigns can change behaviour across large populations, especially when **services, community programmes and supportive policy** are available. Longer, better-funded campaigns do better [@wakefield2010]
+- **Review of reviews (six topics):** evidence is **mixed**. Campaigns can reduce sedentary behaviour, influence sexual health and help smoking cessation; tobacco campaigns are cost-effective; longer, more intense campaigns work better [@stead2019]
+- Park's claim that face-to-face beats mass media: **no review we found tests this directly**
+:::
+::: {.column width="44%"}
+![](images/n3_pulse_polio_day_gwalior_2014.jpg){fig-alt="A woman gives polio drops to a child as parents and officials crowd round on Pulse Polio day, Gwalior, 2014" height="300"}
+:::
+::::
+
+::: credit
+Image: Shobhit Gosain, CC BY-SA 3.0, via Wikimedia Commons.
+:::
+
+::: notes
+Clock: 42.5–44 min (cumulative 44).
+Wakefield 2010 is a narrative review. Stead 2019 was seen only as a summary; read the full report before quoting.
+Weak evidence that combined approaches do better (small reviews of 10 to 14 studies in low-tier journals); say "look better", not "are better".
+:::
+
+## Kilkari and Mobile Academy {.smaller}
+
+- **Kilkari:** stage-based voice messages to pregnant women and families. **Mobile Academy:** a phone training course for frontline workers. **Mobile Kunji:** a job aid for workers
+- Government of India adopted Kilkari and Mobile Academy and scaled them to 12 more states by 2019 [@dutt2022]
+- Trial result: breastfeeding no effect; contraception and immunisation small gains (Lecture 1)
+- Modelled cost: about **US$392 to 953 per life saved** (programme perspective, Lives Saved Tool, not observed deaths) [@lefevre2023]
+
+::: notes
+Clock: 44–45 min (cumulative 45).
+Cost-effectiveness is modelled: say "estimated".
+:::
+
+## ASHAs: communication at the doorstep {.smaller}
+
+- **Five trials in South Asia**, home visits by community health workers: neonatal deaths RR **0.62** (95% CI 0.44 to 0.87); trials were research-run, packages included community mobilisation [@gogia2010]
+- **At scale, India:** quarterly ASHA visits to infants (Home Based Newborn Care Plus) increased visits but had **no detectable effect** on feeding, hand-washing, ORS or immunisation. Quasi-experimental study [@newtonlewis2021]
+- **Chhattisgarh survey** (1,928 newborns): **74.1%** received the six visits; not national [@garg2022]
+
+[Messages by a trusted person work in trials. At scale, workload, incentives and supplies decide.]{.important}
+
+::: notes
+Clock: 45–47 min (cumulative 47).
+Gogia: search to 2008. Newton-Lewis: quasi-experimental, difference-in-differences, post-neonatal period (3 to 12 months).
+:::
+
+## A home visit in practice
+
+![](images/n3_asha_deworming_doorstep_telangana.jpg){fig-alt="At a doorstep a mother holds a toddler while a man gives deworming medicine and a woman records it, Telangana" height="340"}
+
+Doorstep contact is where a trusted person can give advice and see the home.
+
+::: credit
+Image: Hemanth.Wiki2025, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+
+::: notes
+Picture slide. No added time (take it from the slide before).
+:::
+
+## Infodemic {.smaller}
+:::: {.columns}
+::: {.column width="56%"}
+> "An infodemic is too much information including false or misleading information in digital and physical environments during a disease outbreak."
+
+- It makes it hard for people to find **trustworthy sources** and reliable guidance
+- Misinformation is a risk in itself: it can reduce trust and compliance, and raise vaccine hesitancy
+:::
+::: {.column width="44%"}
+![](images/n3_news_aljazeera_covid_misinformation_india_2020.png){fig-alt="Al Jazeera headline: Misinformation, fake news spark India coronavirus fears" height="200"}
+:::
+::::
+
+::: credit
+Sources: @who_infodemic; @tangcharoensathien2020; @kisa2024.<br>Image: Al Jazeera, 10 March 2020 (headline screenshot).
+:::
+
+::: notes
+Clock: 47–48.5 min (cumulative 48.5).
+The scoping review (Kisa 2024) links misinformation to mental health impact, vaccine hesitancy and health care decision-making; scoping review, no effect sizes.
+:::
+
+## WHO framework for managing an infodemic {.smaller}
+
+- Online consultation: **594 ideas** distilled into **50 actions** in **five action areas**
+- Messages must be evidence-based, reach people, and be translated into **actionable** advice
+- Governments should reach key communities and tailor messages; form partnerships across sectors; track what people are asking and hearing
+
+::: credit
+Source: @tangcharoensathien2020.
+:::
+
+::: notes
+Clock: 48.5–49.5 min (cumulative 49.5).
+This is a consultation-derived framework; not tested for effect.
+:::
+
+## What worked against misinformation {.smaller}
+
+A scoping review of COVID-19 misinformation (December 2019 to September 2023) found these strategies in use:
+
+- Enhancing **health literacy**
+- Using **digital technology**
+- Clear, authoritative communication
+- **Fact-checking**
+- **Community engagement** and targeted campaigns
+
+::: {.callout-note appearance="simple"}
+A scoping review lists strategies. It does not measure effect sizes.
+:::
+
+::: credit
+Source: @kisa2024.
+:::
+
+::: notes
+Clock: 49.5–51 min (cumulative 51).
+:::
+
+## India: WhatsApp misinformation {.smaller}
+:::: {.columns}
+::: {.column width="56%"}
+- Web survey of **1,137** WhatsApp users in India: users **aged over 65** were the most vulnerable to COVID-19 misinformation
+- Convenience sample, not representative
+
+[Ask: who in your family forwards messages? What do you do?]{.important}
+:::
+::: {.column width="44%"}
+![](images/n3_news_aljazeera_whatsapp_rumours_2018.png){fig-alt="Al Jazeera headline: In India, WhatsApp stirs up deadly rumours" height="200"}
+:::
+::::
+
+::: credit
+Source: @bapaye2021.<br>Image: Al Jazeera, 17 July 2018 (headline screenshot). About child-abduction rumours, not COVID.
+:::
+
+::: notes
+Clock: 51–52 min (cumulative 52).
+VERIFY author initials in the bib. A second Indian source (Sharma 2022, Cureus, n = 203 health workers, one hospital) is available if needed.
+Show of hands: "Who has corrected a family WhatsApp forward?"
+:::
+
+## Risk communication for NCDs in India {.smaller}
+
+A review of a decade of evidence: **multi-channel** communication (digital tools plus interpersonal contact) gave the best results, especially in local languages and for low literacy.
+
+- Trusted messengers, tailored content and community involvement
+- Challenges: digital divide, variable health literacy, uneven training of frontline workers
+
+::: credit
+Source: @singhal2026.
+:::
+
+::: notes
+Clock: 52–53 min (cumulative 53).
+Abstract read only; a narrative review.
+:::
+
+## Judging a public message {.smaller}
+
+Take one message, for example a pack warning, a vaccination poster or a forwarded WhatsApp message. Score it using Park's list:
+
+| Check | Yes / No |
+|---|---|
+| In line with the objective | |
+| Based on a felt need | |
+| Clear, specific, accurate | |
+| Timely; fits the audience; culturally appropriate | |
+| Comes from a **credible** source | |
+| Has a way to give **feedback** | |
+| Supported by **services** (can people act?) | |
+
+::: notes
+Clock: 53–55 min (cumulative 55).
+Show of hands for each row on a message you project. The last row ties back to the mass media and Kilkari evidence: messages work best with services.
+:::
+
+## Quick check (1 of 2)
+
+**1.** Which is NOT one of the five components of the communication process in Park?
+a) Sender  b) Channel  c) Counsellor  d) Feedback
+
+**2.** In teach-back, you ask the patient to:
+a) Say "I understand"  b) Say it back in their own words  c) Read a leaflet
+
+**3.** Brief advice by a physician to quit smoking: relative risk 1.66, absolute gain of about:
+a) 1 to 3 percentage points  b) 20 points  c) 50 points
+
+::: notes
+Clock: 55–56.5 min (cumulative 56.5).
+Show of hands for each.
+Answers: 1 c. 2 b. 3 a.
+:::
+
+## Quick check (2 of 2)
+
+**4.** The odds ratio 1.55 for motivational interviewing comes from:
+a) Lundahl 2013  b) Rubak 2005  c) Cochrane 2013
+
+**5.** In the ASHA home-visit study at scale (Home Based Newborn Care Plus), the effect on key outcomes was:
+a) Large  b) No detectable effect  c) Harmful
+
+**6.** An infodemic is:
+a) A rise in infections  b) Too much information, including false or misleading, during an outbreak  c) A mass media campaign
+
+::: notes
+Clock: 56.5–57.5 min (cumulative 57.5).
+Show of hands for each.
+Answers: 4 a. 5 b. 6 b.
+:::
+
+## Take Home Message {.smaller}
+
+1. Communication is a **two-way** process: sender, message, channel, receiver, **feedback**
+2. Use **plain words**, check understanding with **teach-back**, and respond to feelings
+3. Counsel, do not only advise: **5As** and **motivational interviewing** help in a brief visit
+4. Choose methods to fit the audience; **combine** them; support them with **services**
+5. In outbreaks, trusted sources and clear messages matter as much as the facts
+
+Opening question: ask a patient to say back what you told them.
+
+::: notes
+Clock: 57.5–60 min (cumulative 60).
+End of the two-lecture series. If a third session is planned, add the next topic here.
+:::
+
+## References {.smaller .scrollable}
+
+::: {#refs}
+:::
+
+::: notes
+Not timed. VERIFY flags are marked in references.bib and sources-facts.md.
+:::
