@@ -28,21 +28,11 @@ PRESENTER: add one line here on what the previous class ended on (placeholder, t
 :::
 
 ## Question
-:::: {.columns}
-::: {.column width="56%"}
+
 A patient with diabetes is told, correctly, to cut down sugar and walk daily.
 Three months later, nothing has changed.
 
 [Why?]{.important}
-:::
-::: {.column width="44%"}
-![](images/n3_doctor_patient_clinic_mizoram_2010.jpg){fig-alt="A doctor writes notes while a mother and child sit across the table at a free health clinic, Mizoram" height="330"}
-:::
-::::
-
-::: credit
-Image: PIB, Govt of India, free health clinic, Mizoram, 2010 (GODL-India).
-:::
 
 ::: notes
 Clock: 1–2 min (cumulative 2).
