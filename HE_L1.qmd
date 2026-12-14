@@ -69,6 +69,10 @@ Read the objectives aloud. Keep it to 1.5 minutes.
 | 50–57 | Planning and evaluating a programme |
 | 57–60 | Take Home Message |
 
+::: credit
+Structure follows Park's Textbook of Preventive and Social Medicine, ch. 22 [@park_ch22]. Page references are in the speaker notes.
+:::
+
 ::: notes
 Clock: 3.5–5 min (cumulative 5).
 Source for the structure of the content: Park, Communication for Health Education (ch. 22), plus evidence added from the literature review in docs/literature-review.md.
@@ -107,7 +111,7 @@ The same WHO glossary adds:
 | Ends when the talk ends | Ends when the person can act |
 
 ::: credit
-Source: @who1998glossary. Table: simplified from Park, ch. 22.
+Source: @who1998glossary. Table: teaching summary.
 :::
 
 ::: notes
@@ -115,10 +119,10 @@ Clock: 6.5–7.5 min (cumulative 7.5).
 The table is a teaching summary, not a quote.
 :::
 
-## Other definitions in Park's textbook {.smaller}
+## Other definitions of health education {.smaller}
 
 - "Translation of what is known about health into desirable individual and community behaviour patterns by means of an educational process"
-- "The process by which individuals and groups of people learn to behave in a manner conducive to the promotion, maintenance or restoration of health" (as quoted in Park, attributed to Last)
+- "The process by which individuals and groups of people learn to behave in a manner conducive to the promotion, maintenance or restoration of health" (attributed to Last)
 - "Any combination of learning experiences designed to facilitate voluntary adaptations of behaviour conducive to health" (Green et al., 1980)
 
 ::: {.callout-note appearance="simple"}
@@ -126,11 +130,12 @@ Common words: **learning**, **voluntary**, **behaviour**. Education does not ord
 :::
 
 ::: credit
-Sources: Park, ch. 22 [@park_ch22]; @green1980.
+Source: @green1980.
 :::
 
 ::: notes
 Clock: 7.5–8.5 min (cumulative 8.5).
+Textbook: Park, ch. 22.
 VERIFY before class: (1) Park prints Green's definition as "learning opportunities" and dates it 1979; the verified wording is "learning experiences", 1980 (Mayfield). (2) The Last definition is quoted as Park prints it; the dictionary entry itself was not read. (3) Park's attribution of a fourth definition ("encouraging people to want to be healthy...") to WHO 1978 Alma-Ata is not supported; it is left off this slide.
 :::
 
@@ -141,12 +146,9 @@ VERIFY before class: (1) Park prints Green's definition as "learning opportuniti
 3. Arouse interest, give knowledge, improve **skills** and change attitudes so people make rational decisions about their own problems
 4. Stimulate **self-reliance and participation** at every step, from identifying problems to solving them
 
-::: credit
-Source: Park, ch. 22, "Aims and objectives" [@park_ch22].
-:::
-
 ::: notes
 Clock: 8.5–9.5 min (cumulative 9.5).
+Textbook: Park, ch. 22, "Aims and objectives".
 Paraphrase of Park's four aims.
 :::
 
@@ -159,12 +161,9 @@ Paraphrase of Park's four aims.
 | Community participation | Community **involvement** |
 | Dependence on services | Individual and community **self-reliance** |
 
-::: credit
-Source: Park, ch. 22, "Changing concepts" (shift after Alma-Ata 1978) [@park_ch22].
-:::
-
 ::: notes
 Clock: 9.5–10 min (cumulative 10).
+Textbook: Park, ch. 22, "Changing concepts" (shift after Alma-Ata 1978).
 Move fast. This sets up the Ottawa slide.
 :::
 
@@ -261,30 +260,24 @@ Chauhan 2024: not India only.
 
 [Persuasion becomes propaganda when it is used deliberately to manipulate.]{.important}
 
-::: credit
-Source: Park, ch. 22, Table 1 and p. 953 [@park_ch22].
-:::
-
 ::: notes
 Clock: 14–15 min (cumulative 15).
+Textbook: Park, ch. 22, Table 1 and p. 953.
 Show of hands: "A graphic warning on a cigarette pack: education or propaganda?" Let them argue. It appeals to emotion but also gives true information. Park's table is a textbook contrast; real campaigns mix both.
 :::
 
 ## Four approaches to health education {.smaller}
 
-| Approach | Idea | Park's example |
+| Approach | Idea | Classic example |
 |---|---|---|
 | **Regulatory** | Change behaviour by law and force | Child Marriage Restraint Act; compulsory seat belts |
 | **Service** | Provide services at the door; people will use them | Free water-seal latrines (1960s) |
 | **Health education** | Informed people choose for themselves | Anti-smoking, nutrition education |
 | **Primary health care** | People take part in planning and delivery | Community involvement, intersectoral work |
 
-::: credit
-Source: Park, ch. 22, "Approach to health education" [@park_ch22].
-:::
-
 ::: notes
 Clock: 15–16.5 min (cumulative 16.5).
+Textbook: Park, ch. 22, "Approach to health education".
 Park gives four approaches. We take each one, with an Indian case and the evidence.
 :::
 
@@ -300,11 +293,12 @@ Park gives four approaches. We take each one, with an Indian case and the eviden
 The approach: change behaviour **by law**. It is fast and simple on paper.
 
 ::: credit
-Source: Park, ch. 22, p. 954 [@park_ch22]; examples from lecturer.
+examples from lecturer.
 :::
 
 ::: notes
 Clock: 16.5–17 min (cumulative 17).
+Textbook: Park, ch. 22, p. 954.
 VERIFY: the Child Marriage Restraint Act (1929) was replaced by the Prohibition of Child Marriage Act, 2006. Park still names the older Act. Say both if a student asks.
 :::
 
@@ -319,12 +313,9 @@ VERIFY: the Child Marriage Restraint Act (1929) was replaced by the Prohibition 
 "The coercive approach runs counter to the basic tenet of health education, that is, in health education, we do not force people to change."
 :::
 
-::: credit
-Source: Park, ch. 22, p. 954 [@park_ch22].
-:::
-
 ::: notes
 Clock: 17–17.5 min (cumulative 17.5).
+Textbook: Park, ch. 22, p. 954.
 Next slide: the example Park uses, the 1976-77 sterilisation drive.
 :::
 
@@ -336,15 +327,16 @@ Next slide: the example Park uses, the 1976-77 sterilisation drive.
 - Congress lost the March 1977 election. Sterilisation **contributed to** the loss. Other causes also mattered
 
 ::: {.callout-note appearance="simple"}
-Lesson: it is hard to enforce a measure unless most people favour it and it does not interfere with individual rights (Park).
+Lesson: it is hard to enforce a measure unless most people favour it and it does not interfere with individual rights.
 :::
 
 ::: credit
-Sources: @shah1978 (target, methods, complaints); @gwatkin1979 via secondary source (8.3 million); Park [@park_ch22].
+Sources: @shah1978 (target, methods, complaints); @gwatkin1979 via secondary source (8.3 million).
 :::
 
 ::: notes
 Clock: 17.5–20 min (cumulative 20).
+Textbook: Park, ch. 22, p. 954.
 Teach with care. Say "contributed to", not "caused". Do not say the target was 8 million: the central target was 4.3 million; 8.3 million is the number reported achieved.
 Death count: Shah Commission text reads about 1,774 complaints (secondary sources say 1,778). Complaints, not confirmed deaths; in Delhi, of 71 complaints looked into, 13 were attributed to sterilisation (report para 21.290).
 VERIFY before class: 8.3 million and the effect on the 1977 election and later policy are from secondary sources. Read Gwatkin 1979 and Connelly 2006 for a firm claim.
@@ -403,7 +395,7 @@ INFOGRAPHIC [S2] placeholder: Indian cigarette pack pictorial warning (see infog
 :::: {.columns}
 ::: {.column width="56%"}
 - 1960s Basic Health Services: give everything at the door and people will use it
-- Park: it **failed** because it was not based on the **felt needs** of the people
+- It **failed** because it was not based on the **felt needs** of the people
 - Example: free water-seal latrines were built; many people did not use them because it was not their habit
 
 [People do not accept a programme or service, even if free, unless it is based on their felt needs.]{.important}
@@ -414,11 +406,12 @@ INFOGRAPHIC [S2] placeholder: Indian cigarette pack pictorial warning (see infog
 ::::
 
 ::: credit
-Source: Park, ch. 22, p. 955 [@park_ch22].<br>Image: The Wire, 19 March 2019 (headline screenshot). One region only.
+Image: The Wire, 19 March 2019 (headline screenshot). One region only.
 :::
 
 ::: notes
 Clock: 22–23 min (cumulative 23).
+Textbook: Park, ch. 22, p. 955.
 Same lesson in the hand-washing trials later: free soap helped, education alone did less.
 :::
 
@@ -430,12 +423,9 @@ Same lesson in the hand-washing trials later: free soap helped, education alone 
 - Mass media and social organisations must help introduce new attitudes
 - Start early: attitudes form in young people
 
-::: credit
-Source: Park, ch. 22, p. 955 [@park_ch22].
-:::
-
 ::: notes
 Clock: 23–24 min (cumulative 24).
+Textbook: Park, ch. 22, p. 955.
 Park says education alone is insufficient: the target population must also have access to proven preventive measures.
 :::
 
@@ -453,11 +443,12 @@ Park says education alone is insufficient: the target population must also have 
 ::::
 
 ::: credit
-Source: Park, ch. 22, p. 955 [@park_ch22].<br>Image: Diagram: lecturer's drawing, after Park.
+Image: Diagram: lecturer's drawing.
 :::
 
 ::: notes
 Clock: 24–25 min (cumulative 25).
+Textbook: Park, ch. 22, p. 955.
 Alma-Ata: individuals have a right and duty to participate in planning and implementation of their health care (Park quotes it).
 :::
 
@@ -519,11 +510,12 @@ Webb and Sheeran: mostly high-income, many not health-specific. Albarracin: pool
 ::::
 
 ::: credit
-Source: Park, ch. 22, "Models of health education" [@park_ch22].<br>Image: Diagram: lecturer's drawing.
+Image: Diagram: lecturer's drawing.
 :::
 
 ::: notes
 Clock: 29–30 min (cumulative 30).
+Textbook: Park, ch. 22, "Models of health education".
 This is the "telling" stage.
 :::
 
@@ -539,12 +531,9 @@ This is the "telling" stage.
 - Adoption is slow at first, then increases
 - At the evaluation and decision stages, **interpersonal contact** (friends, kin, technical persons) matters most
 
-::: credit
-Source: Park, ch. 22, Fig. 2 [@park_ch22].
-:::
-
 ::: notes
 Clock: 30–31.5 min (cumulative 31.5).
+Textbook: Park, ch. 22, Fig. 2.
 Awareness alone is "not of much value unless it leads to motivation" (Park).
 :::
 
@@ -553,7 +542,7 @@ Awareness alone is "not of much value unless it leads to motivation" (Park).
 ::: {.column width="56%"}
 - The person is not the only target: the **social environment** shapes behaviour
 - People often do not try something new until it is **approved by their group**
-- Example in Park: adoption of vasectomy or loop insertion is easier with group support
+- Example: adoption of vasectomy or loop insertion is easier with group support
 - Effective plans use **all** the ways to change behaviour and recognise that the approach differs by behaviour
 :::
 ::: {.column width="44%"}
@@ -562,11 +551,12 @@ Awareness alone is "not of much value unless it leads to motivation" (Park).
 ::::
 
 ::: credit
-Source: Park, ch. 22, p. 956 [@park_ch22].<br>Image: Ganesh Dhamodkar, CC BY 4.0, via Wikimedia Commons (self-help group, Maharashtra).
+Image: Ganesh Dhamodkar, CC BY 4.0, via Wikimedia Commons (self-help group, Maharashtra).
 :::
 
 ::: notes
 Clock: 31.5–32.5 min (cumulative 32.5).
+Textbook: Park, ch. 22, p. 956.
 Bridge to COM-B: opportunity includes social and physical environment.
 :::
 
@@ -712,12 +702,9 @@ Show of hands: "Would you stop this programme?" Then: contraception and immunisa
 :::
 ::::
 
-::: credit
-Source: Park, ch. 22, "Principles of health education" [@park_ch22].
-:::
-
 ::: notes
 Clock: 40–41 min (cumulative 41).
+Textbook: Park, ch. 22, "Principles of health education".
 Park lists 12. We group them in four slides.
 :::
 
@@ -729,12 +716,9 @@ Park lists 12. We group them in four slides.
 
 [How can you invite participation in an antenatal clinic?]{.important}
 
-::: credit
-Source: Park, ch. 22, pp. 957–958 [@park_ch22].
-:::
-
 ::: notes
 Clock: 41–42.5 min (cumulative 42.5).
+Textbook: Park, ch. 22, pp. 957–958.
 Show of hands: "Who has asked a patient what they already know before explaining?"
 :::
 
@@ -751,18 +735,19 @@ Show of hands: "Who has asked a patient what they already know before explaining
 ::::
 
 ::: credit
-Source: Park, ch. 22, p. 958 [@park_ch22].<br>Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
+Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
 :::
 
 ::: notes
 Clock: 42.5–44 min (cumulative 44).
+Textbook: Park, ch. 22, p. 958.
 Park's examples. Keep them; they land well. Next lecture returns to plain language.
 :::
 
 ## Principles 7 and 8: learning by doing, known to unknown {.smaller}
 :::: {.columns}
 ::: {.column width="56%"}
-- **Learning by doing:** "If I hear, I forget; if I see, I remember; if I do, I know" (Chinese proverb, as in Park)
+- **Learning by doing:** "If I hear, I forget; if I see, I remember; if I do, I know" (Chinese proverb)
 - **Known to unknown:** start from what people already know and hang new knowledge on it
 - Also: concrete to abstract, simple to complex, easy to difficult
 
@@ -774,11 +759,12 @@ Park's examples. Keep them; they land well. Next lecture returns to plain langua
 ::::
 
 ::: credit
-Source: Park, ch. 22, p. 958 [@park_ch22].<br>Image: The Leprosy Mission International / Wellcome Collection, CC BY 4.0.
+Image: The Leprosy Mission International / Wellcome Collection, CC BY 4.0.
 :::
 
 ::: notes
 Clock: 44–45.5 min (cumulative 45.5).
+Textbook: Park, ch. 22, p. 958.
 :::
 
 ## Principles 9 to 12 {.smaller}
@@ -788,12 +774,9 @@ Clock: 44–45.5 min (cumulative 45.5).
 - **Feedback:** the educator changes message and channel in light of the audience's response
 - **Leaders:** teachers, headmen, local leaders carry the message; they are agents of change
 
-::: credit
-Source: Park, ch. 22, p. 958 [@park_ch22].
-:::
-
 ::: notes
 Clock: 45.5–47 min (cumulative 47).
+Textbook: Park, ch. 22, p. 958.
 ASHA and local leaders fit here: trusted people inside the community.
 :::
 
@@ -865,12 +848,9 @@ No evidence was found for school-based anaemia education; do not claim an effect
 :::
 ::::
 
-::: credit
-Source: Park, ch. 22, "Planning and management" [@park_ch22].
-:::
-
 ::: notes
 Clock: 50–51.5 min (cumulative 51.5).
+Textbook: Park, ch. 22, "Planning and management".
 Park: planning and evaluation are essential to effective health education.
 :::
 
@@ -897,7 +877,7 @@ The numbers are for teaching only. Students should write their own objective tha
 
 ## Evaluating a health education programme {.smaller}
 
-Park: continuous evaluation of **knowledge, attitudes, behaviour and satisfaction**.
+Evaluation should be continuous, covering **knowledge, attitudes, behaviour and satisfaction**.
 
 | Level | Question | Hand-washing example |
 |---|---|---|
@@ -907,17 +887,18 @@ Park: continuous evaluation of **knowledge, attitudes, behaviour and satisfactio
 | Impact | Did health improve? | Fewer diarrhoea absences |
 
 ::: credit
-Source: Park, ch. 22 [@park_ch22]. Levels and examples: teaching summary.
+Levels and examples: teaching summary.
 :::
 
 ::: notes
 Clock: 53–54.5 min (cumulative 54.5).
+Textbook: Park, ch. 22.
 Lesson from the evidence: self-reported behaviour overstates change; direct observation is better but costly.
 :::
 
 ## Quick check (1 of 2)
 
-**1.** Which approach did Park's example of free, unused water-seal latrines illustrate?
+**1.** Which approach did the example of free, unused water-seal latrines illustrate?
 a) Regulatory  b) Service  c) Health education  d) Primary health care
 
 **2.** In the Kilkari trial, which outcome showed no clear effect?
