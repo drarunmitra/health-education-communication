@@ -37,6 +37,14 @@ Show of hands: "Remembered most of it? About half? Very little?" Most hands go t
 Do not explain yet. Return at the teach-back slide.
 :::
 
+## Consultation time in the news
+
+![](images/news_doctor.png){fig-alt="Consultation time in the news: Business Standard (PTI), 9 November 2017" .r-stretch}
+
+::: credit
+Business Standard (PTI), 9 November 2017 (headline screenshot). Primary care average from 2015; mixes all settings.
+:::
+
 ## By the end of today, you will be able to
 
 1. **Describe** the communication process, types, functions and barriers
@@ -165,6 +173,14 @@ Source: Park, ch. 22, p. 952 [@park_ch22].
 ::: notes
 Clock: 10–11.5 min (cumulative 11.5).
 Show of hands: "Which barrier do you meet most in OPD?"
+:::
+
+## Vaccine fear in the news
+
+![](images/news_vaccine.png){fig-alt="Vaccine fear in the news: Deccan Herald, 2021" .r-stretch}
+
+::: credit
+Deccan Herald, 2021 (headline screenshot). Story is from May 2021; the page shows a later update date.
 :::
 
 ## Language, literacy and family: barriers in Indian practice {.smaller}
@@ -318,6 +334,14 @@ That is why this class has a demonstration.
 Clock: 22–23 min (cumulative 23).
 Geoffroy 2020 is from France; abstract read. Indian quote is from Choudhary and Gupta 2015 (48 students, pre-post, no control); abstract read; not in bib; VERIFY before using on a slide.
 Venktaramana 2022: abstract read.
+:::
+
+## Violence against doctors in the news
+
+![](images/news_bmj.png){fig-alt="Violence against doctors in the news: BMJ, 2018" .r-stretch}
+
+::: credit
+BMJ, 2018 (headline screenshot). An opinion article.
 :::
 
 ## Open questions and listening {.smaller}
@@ -599,6 +623,14 @@ Wakefield 2010 is a narrative review. Stead 2019 was seen only as a summary; rea
 Weak evidence that combined approaches do better (small reviews of 10 to 14 studies in low-tier journals); say "look better", not "are better".
 :::
 
+## Polio-free India in the news
+
+![](images/news_polio.png){fig-alt="Polio-free India in the news: Business Standard (PTI), 14 January 2014" .r-stretch}
+
+::: credit
+Business Standard (PTI), 14 January 2014 (headline screenshot). Celebrity reaction; does not prove the campaign caused it.
+:::
+
 ## Kilkari and Mobile Academy {.smaller}
 
 - **Kilkari:** stage-based voice messages to pregnant women and families. **Mobile Academy:** a phone training course for frontline workers. **Mobile Kunji:** a job aid for workers
@@ -609,6 +641,14 @@ Weak evidence that combined approaches do better (small reviews of 10 to 14 stud
 ::: notes
 Clock: 44–45 min (cumulative 45).
 Cost-effectiveness is modelled: say "estimated".
+:::
+
+## Kilkari: the programme page
+
+![](images/news_armman.png){fig-alt="Kilkari: the programme page: ARMMAN page, 2026" .r-stretch}
+
+::: credit
+ARMMAN page, 2026 (page image). The organisation's own claims.
 :::
 
 ## ASHAs: communication at the doorstep {.smaller}

@@ -322,6 +322,14 @@ Textbook: Park, ch. 22, p. 954.
 Next slide: the example Park uses, the 1976-77 sterilisation drive.
 :::
 
+## Helmet rules in the news
+
+![](images/news_helmet.png){fig-alt="Helmet rules in the news: Deccan Herald, 5 July 2026" .r-stretch}
+
+::: credit
+Deccan Herald, 5 July 2026 (headline screenshot). One city (Kalaburagi).
+:::
+
 ## A regulatory failure: sterilisation drive, 1976–77 {.smaller}
 - **Target:** the central Health Ministry set **4.3 million** sterilisations for 1976–77. States set **higher** targets (for example UP 4 lakh raised to 15 lakh)
 - **Methods reported:** stopped salaries, withheld increments, transfers, suspension, termination
@@ -363,6 +371,14 @@ Picture slide. No added time (take it from the slide before).
 
 ::: credit
 Image: Al Jazeera, 25 June 2025 (headline screenshot).
+:::
+
+## The 1977 election in the news
+
+![](images/news_fpj.png){fig-alt="The 1977 election in the news: Free Press Journal, 2019" .r-stretch}
+
+::: credit
+Free Press Journal, 2019 (headline screenshot). 2019 look back.
 :::
 
 ## Regulation that works with education: tobacco warnings {.smaller}
