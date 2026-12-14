@@ -79,23 +79,24 @@ Source for the structure of the content: Park, Communication for Health Educatio
 :::
 
 ## What is health education? {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 > "Health education comprises consciously constructed opportunities for learning involving some form of communication designed to improve health literacy, including improving knowledge, and developing life skills which are conducive to individual and community health."
-:::
-::: {.column width="44%"}
-![](images/n3_health_awareness_camp_women_ap.jpg){fig-alt="A woman speaks to seated women and girls in a classroom; a banner reads Health Awareness Camp for Women and Adolescent Girls" height="250"}
-:::
-::::
 
 ::: credit
-Source: @who1998glossary.<br>Image: Nutansai, CC BY-SA 4.0, via Wikimedia Commons (Andhra Pradesh, 2013).
+Source: @who1998glossary.
 :::
 
 ::: notes
 Clock: 5–6.5 min (cumulative 6.5).
 Read slowly. Underline three phrases: "consciously constructed", "learning", "life skills".
 Source text read in full (WHO/HPR/HEP/98.1, the 1998 glossary). VERIFIED.
+:::
+
+## What is health education?
+
+![](images/n3_health_awareness_camp_women_ap.jpg){fig-alt="A woman speaks to seated women and girls in a classroom; a banner reads Health Awareness Camp for Women and Adolescent Girls" .r-stretch}
+
+::: credit
+Image: Nutansai, CC BY-SA 4.0, via Wikimedia Commons (Andhra Pradesh, 2013).
 :::
 
 ## More than giving information {.smaller}
@@ -171,25 +172,26 @@ Move fast. This sets up the Ottawa slide.
 
 The Ottawa Charter (1986) named five action areas:
 
-:::: {.columns}
-::: {.column width="48%"}
 Health education sits mainly under **personal skills**.
 
 After Ottawa, policy and environment drew more attention. Education then **evolved** towards health literacy [@nutbeam2018].
-:::
-::: {.column width="52%"}
-![](images/d_ottawa_areas.png){fig-alt="Diagram of the five Ottawa Charter action areas with personal skills highlighted" height="330"}
-:::
-::::
 
 ::: credit
-Sources: @thomas2025; @nutbeam2018. Diagram: lecturer's simplified drawing.
+Sources: @thomas2025; @nutbeam2018.
 :::
 
 ::: notes
 Clock: 10–11.5 min (cumulative 11.5).
 Do not repeat the Ottawa history lecture. One line: education alone cannot change what people can afford or access.
 Both sources read as abstracts only.
+:::
+
+## Health education within health promotion
+
+![](images/d_ottawa_areas.png){fig-alt="Diagram of the five Ottawa Charter action areas with personal skills highlighted" .r-stretch}
+
+::: credit
+Diagram: lecturer's simplified drawing.
 :::
 
 ## Health literacy
@@ -227,19 +229,12 @@ Ask: "Which level does reading an ORS packet need? Which level does judging a Wh
 
 ## Literacy and health literacy in India {.smaller}
 
-:::: {.columns}
-::: {.column width="46%"}
-![](images/c_literacy_india.png){fig-alt="Bar chart of literacy: Census 2011 74.04 percent, NFHS-5 women 71.5 percent, NFHS-5 men 84.4 percent" height="300"}
-:::
-::: {.column width="54%"}
 - These are **literacy** figures. The age groups and definitions differ. Do not compare them directly
 - There is **no national health literacy figure** from a validated tool. Local studies exist
 - In 22 studies, **51.2%** of TB patients had limited health literacy (95% CI 48.0 to 54.3) [@chauhan2024]
-:::
-::::
 
 ::: credit
-Sources: @census2011; @nfhs5; @chauhan2024. Chart: lecturer's drawing.
+Sources: @census2011; @nfhs5; @chauhan2024.
 :::
 
 ::: notes
@@ -247,6 +242,14 @@ Clock: 13.5–14 min (cumulative 14).
 Park prints "about 25 per cent illiterate"; this is probably the Census 2011 figure of about 26% not literate. Use the current figures above.
 VERIFY: Census 2011 figure came from secondary summaries. PLFS 2023-24 reports 80.9% (age 7+) but was not verified at source.
 Chauhan 2024: not India only.
+:::
+
+## Literacy in India
+
+![](images/c_literacy_india.png){fig-alt="Bar chart of literacy: Census 2011 74.04 percent, NFHS-5 women 71.5 percent, NFHS-5 men 84.4 percent" .r-stretch}
+
+::: credit
+Sources: @census2011; @nfhs5. Chart: lecturer's drawing.
 :::
 
 ## Education and propaganda {.smaller}
@@ -342,30 +345,27 @@ Death count: Shah Commission text reads about 1,774 complaints (secondary source
 VERIFY before class: 8.3 million and the effect on the 1977 election and later policy are from secondary sources. Read Gwatkin 1979 and Connelly 2006 for a firm claim.
 :::
 
-## Sterilisation targets in four states, and the news today
+## Sterilisation targets in four states
 
-:::: {.columns}
-::: {.column width="50%"}
-![](images/c_state_targets.png){fig-alt="Dot chart of original and raised sterilisation targets for four states in 1976-77" height="300"}
-:::
-::: {.column width="50%"}
-![](images/n1_news_aljazeera_forced_sterilisation_8m.png){fig-alt="Al Jazeera headline: India forcibly sterilised 8m men, one village remembers 50 years later" height="300"}
-:::
-::::
-
-Left: targets raised by the states. Right: how the drive is reported 50 years later.
+![](images/c_state_targets.png){fig-alt="Dot chart of original and raised sterilisation targets for four states in 1976-77" .r-stretch}
 
 ::: credit
-Image: Chart: lecturer's drawing; data from Shah Commission 1978. Image: Al Jazeera, 25 June 2025 (headline screenshot).
+Chart: lecturer's drawing; data from Shah Commission 1978.
 :::
 
 ::: notes
 Picture slide. No added time (take it from the slide before).
 :::
 
+## The sterilisation drive in the news, 50 years later
+
+![](images/n1_news_aljazeera_forced_sterilisation_8m.png){fig-alt="Al Jazeera headline: India forcibly sterilised 8m men, one village remembers 50 years later" .r-stretch}
+
+::: credit
+Image: Al Jazeera, 25 June 2025 (headline screenshot).
+:::
+
 ## Regulation that works with education: tobacco warnings {.smaller}
-:::: {.columns}
-::: {.column width="62%"}
 - COTPA 2003 requires health warnings on tobacco packs; pictorial warnings now cover 85% of cigarette packs
 - **GATS 2016–17:** among Indian smokers who noticed warnings, **53.1%** intended to quit, against **41.6%** who did not (adjusted OR 1.19, 95% CI 1.07 to 1.33)
 - Impact of pictorial warnings on quit intention rose about **50%** between GATS 2009–10 and 2016–17
@@ -374,14 +374,9 @@ Picture slide. No added time (take it from the slide before).
 ::: {.callout-note appearance="simple"}
 Cross-sectional survey data: this shows an **association** with quit **intention**, not proof of quitting.
 :::
-:::
-::: {.column width="38%"}
-![](images/c_gats_quit_intention.png){fig-alt="Bar chart: 53.1 percent of smokers who noticed warnings intend to quit versus 41.6 percent who did not" height="210"}
-:::
-::::
 
 ::: credit
-Sources: @mehta2026; @tripathy2020; @woelbert2019 (not India).<br>Image: Chart: lecturer's drawing; data from Mehta et al. 2026 (cross-sectional).
+Sources: @mehta2026; @tripathy2020; @woelbert2019 (not India).
 :::
 
 ::: notes
@@ -391,28 +386,34 @@ VERIFY: Mehta 2026 and Tripathy 2020 read as abstracts only. The 85% pack-size f
 INFOGRAPHIC [S2] placeholder: Indian cigarette pack pictorial warning (see infographic-review.md).
 :::
 
+## Regulation that works with education: tobacco warnings
+
+![](images/c_gats_quit_intention.png){fig-alt="Bar chart: 53.1 percent of smokers who noticed warnings intend to quit versus 41.6 percent who did not" .r-stretch}
+
+::: credit
+Sources: @mehta2026; @tripathy2020; @woelbert2019 (not India). Chart: lecturer's drawing; data from Mehta et al. 2026 (cross-sectional).
+:::
+
 ## Service approach {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - 1960s Basic Health Services: give everything at the door and people will use it
 - It **failed** because it was not based on the **felt needs** of the people
 - Example: free water-seal latrines were built; many people did not use them because it was not their habit
 
 [People do not accept a programme or service, even if free, unless it is based on their felt needs.]{.important}
-:::
-::: {.column width="44%"}
-![](images/n1_news_wire_swachh_toilets_bastar.png){fig-alt="The Wire headline: Swachh Bharat toilets in Bastar are used for many things except defecation" height="190"}
-:::
-::::
 
-::: credit
-Image: The Wire, 19 March 2019 (headline screenshot). One region only.
-:::
 
 ::: notes
 Clock: 22–23 min (cumulative 23).
 Textbook: Park, ch. 22, p. 955.
 Same lesson in the hand-washing trials later: free soap helped, education alone did less.
+:::
+
+## Service approach
+
+![](images/n1_news_wire_swachh_toilets_bastar.png){fig-alt="The Wire headline: Swachh Bharat toilets in Bastar are used for many things except defecation" .r-stretch}
+
+::: credit
+Image: The Wire, 19 March 2019 (headline screenshot). One region only.
 :::
 
 ## Health education approach {.smaller}
@@ -430,26 +431,24 @@ Park says education alone is insufficient: the target population must also have 
 :::
 
 ## Primary health care approach {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Starts from the people, with their full **participation** in planning and delivery
 - Based on community involvement and intersectoral coordination
 - Goal: people become **self-reliant** in matters of health
 - Health workers help people identify problems and find workable solutions
-:::
-::: {.column width="44%"}
-![](images/d_phc_community.png){fig-alt="Diagram: community at the centre, with participation, several sectors working together, and self-reliance" height="260"}
-:::
-::::
 
-::: credit
-Image: Diagram: lecturer's drawing.
-:::
 
 ::: notes
 Clock: 24–25 min (cumulative 25).
 Textbook: Park, ch. 22, p. 955.
 Alma-Ata: individuals have a right and duty to participate in planning and implementation of their health care (Park quotes it).
+:::
+
+## Primary health care approach
+
+![](images/d_phc_community.png){fig-alt="Diagram: community at the centre, with participation, several sectors working together, and self-reliance" .r-stretch}
+
+::: credit
+Diagram: lecturer's drawing.
 :::
 
 ## Comparing the four approaches {.smaller}
@@ -470,8 +469,6 @@ This is a teaching summary built from Park.
 :::
 
 ## Why knowing does not become doing {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Park: "the assumption that the acquisition of information will mean a change in an individual's behaviour and attitudes is **fallacious**"
 - A meta-analysis of 47 experiments: a medium-to-large change in intention (d = 0.66) led to only a small-to-medium change in behaviour (d = 0.36) [@webb2006]
 - A review of reviews ranked interventions targeting **knowledge** among the weakest; habits, skills and attitudes ranked higher [@albarracin2024]
@@ -479,15 +476,7 @@ This is a teaching summary built from Park.
 ::: {.callout-note appearance="simple"}
 Knowledge is **necessary but not sufficient**.
 :::
-:::
-::: {.column width="44%"}
-![](images/c_intention_behaviour.png){fig-alt="Bar chart: change in intention d=0.66, change in behaviour d=0.36" height="280"}
-:::
-::::
 
-::: credit
-Image: Chart: lecturer's drawing; data from Webb and Sheeran 2006.
-:::
 
 ::: notes
 Clock: 27–29 min (cumulative 29).
@@ -496,27 +485,33 @@ No named review uses the term "information-deficit model".
 Webb and Sheeran: mostly high-income, many not health-specific. Albarracin: pools across behaviours and settings; critics say it averages across contexts.
 :::
 
+## Why knowing does not become doing
+
+![](images/c_intention_behaviour.png){fig-alt="Bar chart: change in intention d=0.66, change in behaviour d=0.36" .r-stretch}
+
+::: credit
+Chart: lecturer's drawing; data from Webb and Sheeran 2006.
+:::
+
 ## Medical model {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Health education grew out of the biomedical view: give people the scientific facts and they will act
 - Interested in disease as defined by the doctor
 - Social, cultural and psychological factors were thought to matter little
 - It did **not bridge the gap** between knowledge and behaviour
-:::
-::: {.column width="44%"}
-![](images/d_medical_model.png){fig-alt="Diagram: doctor gives facts, person knows the facts, then a gap before the person acts" height="250"}
-:::
-::::
 
-::: credit
-Image: Diagram: lecturer's drawing.
-:::
 
 ::: notes
 Clock: 29–30 min (cumulative 30).
 Textbook: Park, ch. 22, "Models of health education".
 This is the "telling" stage.
+:::
+
+## Medical model
+
+![](images/d_medical_model.png){fig-alt="Diagram: doctor gives facts, person knows the facts, then a gap before the person acts" .r-stretch}
+
+::: credit
+Diagram: lecturer's drawing.
 :::
 
 ## Motivation model: stages of adoption {.smaller}
@@ -538,21 +533,11 @@ Awareness alone is "not of much value unless it leads to motivation" (Park).
 :::
 
 ## Social intervention model {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - The person is not the only target: the **social environment** shapes behaviour
 - People often do not try something new until it is **approved by their group**
 - Example: adoption of vasectomy or loop insertion is easier with group support
 - Effective plans use **all** the ways to change behaviour and recognise that the approach differs by behaviour
-:::
-::: {.column width="44%"}
-![](images/ct_self_help_group_maharashtra.jpg){fig-alt="Women in matching saris sit in a circle on a mat; one speaks into a microphone" height="250"}
-:::
-::::
 
-::: credit
-Image: Ganesh Dhamodkar, CC BY 4.0, via Wikimedia Commons (self-help group, Maharashtra).
-:::
 
 ::: notes
 Clock: 31.5–32.5 min (cumulative 32.5).
@@ -560,9 +545,15 @@ Textbook: Park, ch. 22, p. 956.
 Bridge to COM-B: opportunity includes social and physical environment.
 :::
 
+## Social intervention model
+
+![](images/ct_self_help_group_maharashtra.jpg){fig-alt="Women in matching saris sit in a circle on a mat; one speaks into a microphone" .r-stretch}
+
+::: credit
+Image: Ganesh Dhamodkar, CC BY 4.0, via Wikimedia Commons (self-help group, Maharashtra).
+:::
+
 ## Health Belief Model {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 Whether a person acts depends on what they **believe** about the problem and the action.
 
 - Strongest predictors of later behaviour in 18 longitudinal studies: perceived **benefits** and **barriers**
@@ -572,14 +563,9 @@ Whether a person acts depends on what they **believe** about the problem and the
 ::: {.callout-note appearance="simple"}
 Use it as a question list: Does the person think it is serious? Does the action help? What stops them?
 :::
-:::
-::: {.column width="44%"}
-![](images/n2_health_belief_model.jpg){fig-alt="Diagram of the Health Belief Model" height="330"}
-:::
-::::
 
 ::: credit
-Source: @carpenter2010.<br>Image: Fanwang0912, CC BY-SA 4.0, via Wikimedia Commons.
+Source: @carpenter2010.
 :::
 
 ::: notes
@@ -587,22 +573,23 @@ Clock: 32.5–34 min (cumulative 34).
 VERIFY: the abstract names "two of the predictors" as weak but does not name them. Do not name them on the slide without the full paper. The construct list (susceptibility, severity, benefits, barriers, cues, self-efficacy) is standard textbook content, not checked in this review.
 :::
 
+## Health Belief Model
+
+![](images/n2_health_belief_model.jpg){fig-alt="Diagram of the Health Belief Model" .r-stretch}
+
+::: credit
+Image: Fanwang0912, CC BY-SA 4.0, via Wikimedia Commons.
+:::
+
 ## Stages of Change {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 People move through stages: not thinking about it, thinking about it, preparing, acting, maintaining.
 
 - Idea: match the advice to the stage
 - **Evidence:** in smoking cessation (41 trials, over 33,000 people), stage-based versions were **neither more nor less effective** than non-stage-based ones: "no clear advantage for the staging component"
 - Evidence is for smoking only, and the search ended in 2010
-:::
-::: {.column width="44%"}
-![](images/n2_stages_of_change.jpg){fig-alt="Diagram of the five stages of change with plain wording" height="330"}
-:::
-::::
 
 ::: credit
-Source: @cahill2010.<br>Image: A8younan, CC BY-SA 3.0, via Wikimedia Commons (image has a spelling error).
+Source: @cahill2010.
 :::
 
 ::: notes
@@ -610,9 +597,15 @@ Clock: 34–35.5 min (cumulative 35.5).
 VERIFY: the five stage names are standard textbook content, not checked in this review. A 2024 overview lists stage-based counselling among interventions that increased cessation; that is the effect of counselling, not proof that staging adds value.
 :::
 
+## Stages of Change
+
+![](images/n2_stages_of_change.jpg){fig-alt="Diagram of the five stages of change with plain wording" .r-stretch}
+
+::: credit
+Image: A8younan, CC BY-SA 3.0, via Wikimedia Commons (image has a spelling error).
+:::
+
 ## COM-B: capability, opportunity, motivation {.smaller}
-:::: {.columns}
-::: {.column width="62%"}
 Behaviour needs **all three**:
 
 | | Question | Example: hand-washing |
@@ -622,19 +615,22 @@ Behaviour needs **all three**:
 | **Motivation** | Do they want to? | Disgust, habit, social norm |
 
 - The behaviour change wheel links the three to **9 intervention functions** and **7 policy categories**
-:::
-::: {.column width="38%"}
-![](images/n2_com_b_system.jpg){fig-alt="COM-B system: capability, opportunity and motivation lead to behaviour" height="160"}
-:::
-::::
 
 ::: credit
-Source: @michie2011. Hand-washing column: illustrative.<br>Image: Michie, van Stralen and West, Implementation Science 2011, CC BY 2.0.
+Source: @michie2011. Hand-washing column: illustrative.
 :::
 
 ::: notes
 Clock: 35.5–37 min (cumulative 37).
 Education mainly targets capability. Opportunity and motivation need services, environment and policy.
+:::
+
+## COM-B: capability, opportunity, motivation
+
+![](images/n2_com_b_system.jpg){fig-alt="COM-B system: capability, opportunity and motivation lead to behaviour" .r-stretch}
+
+::: credit
+Image: Michie, van Stralen and West, Implementation Science 2011, CC BY 2.0.
 :::
 
 ## Does theory help?
@@ -655,22 +651,15 @@ The review notes methodological and reporting limits, so the true value of theor
 :::
 
 ## A case: messages by phone, Kilkari {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Voice messages on pregnancy and child care sent to families' phones; scaled to **13 states** and reached over **10 million** mothers and families
 - Randomised trial in 4 districts of Madhya Pradesh: **5,095** women, 2,695 sent messages and 2,400 not
 - Exclusive breastfeeding (main outcome): relative risk **1.04** (95% CI 0.88 to 1.23): **no effect**
 - Modern reversible contraception: RR **1.12** (1.03 to 1.21). Immunisation at 10 weeks: about **1.03 to 1.04**, borderline
 
 [Information alone moved some behaviours a little and others not at all.]{.important}
-:::
-::: {.column width="44%"}
-![](images/c_kilkari_forest.png){fig-alt="Forest plot of Kilkari trial relative risks for three outcomes" height="280"}
-:::
-::::
 
 ::: credit
-Sources: @lefevre2022; @lefevre2023; @dutt2022.<br>Image: Chart: lecturer's drawing; data from LeFevre et al. 2022.
+Sources: @lefevre2022; @lefevre2023; @dutt2022.
 :::
 
 ::: notes
@@ -679,6 +668,14 @@ Authors' limits: women with a phone are likely more advantaged; low exposure red
 The immunisation RR is 1.03 in the abstract and 1.04 in the Results text; the lower confidence bound is 1.00. VERIFY in the PDF; check the publication year.
 Cost-effectiveness is modelled (Lives Saved Tool), not observed.
 Show of hands: "Would you stop this programme?" Then: contraception and immunisation changed; breastfeeding did not.
+:::
+
+## A case: messages by phone, Kilkari
+
+![](images/c_kilkari_forest.png){fig-alt="Forest plot of Kilkari trial relative risks for three outcomes" .r-stretch}
+
+::: credit
+Sources: @lefevre2022; @lefevre2023; @dutt2022. Chart: lecturer's drawing; data from LeFevre et al. 2022.
 :::
 
 ## Principles of health education {.smaller}
@@ -723,20 +720,10 @@ Show of hands: "Who has asked a patient what they already know before explaining
 :::
 
 ## Principles 4 to 6: motivation, comprehension, reinforcement {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - **Motivation:** link advice to what the person wants. A woman may act to look better, not to avoid heart disease
 - **Comprehension:** use words people understand. A patient told to take medicine "one teaspoonful three times a day" had never seen a teaspoon
 - **Reinforcement:** few people learn everything at once. Repeat in different ways, at intervals
-:::
-::: {.column width="44%"}
-![](images/n3_health_education_poster_slum_india.jpg){fig-alt="Health workers test a Hindi breastfeeding poster before villagers in a slum" height="300"}
-:::
-::::
 
-::: credit
-Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
-:::
 
 ::: notes
 Clock: 42.5–44 min (cumulative 44).
@@ -744,27 +731,33 @@ Textbook: Park, ch. 22, p. 958.
 Park's examples. Keep them; they land well. Next lecture returns to plain language.
 :::
 
+## Principles 4 to 6: motivation, comprehension, reinforcement
+
+![](images/n3_health_education_poster_slum_india.jpg){fig-alt="Health workers test a Hindi breastfeeding poster before villagers in a slum" .r-stretch}
+
+::: credit
+Image: John & Penny Hubley / Wellcome Collection, CC BY 4.0.
+:::
+
 ## Principles 7 and 8: learning by doing, known to unknown {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - **Learning by doing:** "If I hear, I forget; if I see, I remember; if I do, I know" (Chinese proverb)
 - **Known to unknown:** start from what people already know and hang new knowledge on it
 - Also: concrete to abstract, simple to complex, easy to difficult
 
 [Demonstrate ORS preparation and ask the mother to prepare it.]{.important}
-:::
-::: {.column width="44%"}
-![](images/n2_india_leprosy_selfcare_poster_demo.jpg){fig-alt="A health worker demonstrates self-care with a cloth poster to two men" height="330"}
-:::
-::::
 
-::: credit
-Image: The Leprosy Mission International / Wellcome Collection, CC BY 4.0.
-:::
 
 ::: notes
 Clock: 44–45.5 min (cumulative 45.5).
 Textbook: Park, ch. 22, p. 958.
+:::
+
+## Principles 7 and 8: learning by doing, known to unknown
+
+![](images/n2_india_leprosy_selfcare_poster_demo.jpg){fig-alt="A health worker demonstrates self-care with a cloth poster to two men" .r-stretch}
+
+::: credit
+Image: The Leprosy Mission International / Wellcome Collection, CC BY 4.0.
 :::
 
 ## Principles 9 to 12 {.smaller}
@@ -781,21 +774,14 @@ ASHA and local leaders fit here: trusted people inside the community.
 :::
 
 ## Principles at work: hand-washing {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Cochrane review, 29 RCTs: hand-washing promotion reduced diarrhoea by about **30%** in communities in low and middle income countries; no evidence on long-term effect
 - **Education alone** (RR 0.84, 95% CI 0.67 to 1.05) was not clearly effective; trials **with free soap** gave RR **0.66**
 - **SuperAmma**, 14 villages in Andhra Pradesh (emotional drivers, not knowledge): hand-washing with soap at key events **37% vs 6%** at 6 months
 
 [What did the villagers have: capability, opportunity, motivation?]{.important}
-:::
-::: {.column width="44%"}
-![](images/c_superamma.png){fig-alt="Bar chart: hand-washing with soap in SuperAmma intervention and control villages at 6 weeks, 6 months and 12 months" height="300"}
-:::
-::::
 
 ::: credit
-Sources: @ejemot2021; @biran2014.<br>Image: Chart: lecturer's drawing; data from Biran et al. 2014.
+Sources: @ejemot2021; @biran2014.
 :::
 
 ::: notes
@@ -803,9 +789,15 @@ Clock: 47–49 min (cumulative 49).
 Link back: service approach (free latrines unused) versus soap provision. Principles: interest, learning by doing, reinforcement.
 :::
 
+## Principles at work: hand-washing
+
+![](images/c_superamma.png){fig-alt="Bar chart: hand-washing with soap in SuperAmma intervention and control villages at 6 weeks, 6 months and 12 months" .r-stretch}
+
+::: credit
+Sources: @ejemot2021; @biran2014. Chart: lecturer's drawing; data from Biran et al. 2014.
+:::
+
 ## Hand-washing in schools {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - **SuperAmma at 12 months:** 29% in intervention and 29% in control villages, after control villages received a shortened version: the effect cannot be read cleanly
 - **Bihar, teacher-led programme** (10 intervention and 10 control schools): self-reported hand-washing with soap on key occasions **35.2% vs 20.1%** (RR 1.77, 95% CI 1.22 to 2.58) at 4 weeks. No effect after defecation (RR 1.18, CI 0.88 to 1.57)
 - Self-reported, short follow-up
@@ -813,20 +805,23 @@ Link back: service approach (free latrines unused) versus soap provision. Princi
 ::: {.callout-note appearance="simple"}
 Lesson: effects fade without reinforcement and are hard to measure. Plan for both.
 :::
-:::
-::: {.column width="44%"}
-![](images/n1_handwashing_stands_school.jpg){fig-alt="A concrete hand-washing trough with taps in a school yard, two boys behind" height="260"}
-:::
-::::
 
 ::: credit
-Sources: @biran2014; @tidwell2020.<br>Image: SuSanA Secretariat / WaterAid, CC BY-SA 2.0, via Wikimedia Commons.
+Sources: @biran2014; @tidwell2020.
 :::
 
 ::: notes
 Clock: 49–50 min (cumulative 50).
 VERIFY: Biran 2014 and Tidwell 2020 DOIs and full titles are not yet in the bib. SuperAmma is observed hand-washing; Bihar is sticker diaries (self-report).
 No evidence was found for school-based anaemia education; do not claim an effect.
+:::
+
+## Hand-washing in schools
+
+![](images/n1_handwashing_stands_school.jpg){fig-alt="A concrete hand-washing trough with taps in a school yard, two boys behind" .r-stretch}
+
+::: credit
+Image: SuSanA Secretariat / WaterAid, CC BY-SA 2.0, via Wikimedia Commons.
 :::
 
 ## Planning a health education programme: 10 steps {.smaller}

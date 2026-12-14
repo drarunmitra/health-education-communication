@@ -168,8 +168,6 @@ Show of hands: "Which barrier do you meet most in OPD?"
 :::
 
 ## Language, literacy and family: barriers in Indian practice {.smaller}
-:::: {.columns}
-::: {.column width="62%"}
 - Among 146 ICU trainees in India: only about **50%** had formal communication training. Barriers named: **family's education level** (78.76%) and **language** (43.15%) [@havaldar2025]
 - Low health literacy is linked to worse ability to **interpret labels and health messages**, more hospitalisation and less screening (96 studies, mostly US) [@berkman2011]
 - In 22 studies, **51.2%** of TB patients had limited health literacy [@chauhan2024]
@@ -177,19 +175,19 @@ Show of hands: "Which barrier do you meet most in OPD?"
 ::: {.callout-note appearance="simple"}
 These are surveys and observational reviews: they show association, not proof that training fixes it.
 :::
-:::
-::: {.column width="38%"}
-![](images/n3_wall_painting_immunisation_schedule_kannada.jpg){fig-alt="A wall painting of the immunisation schedule in Kannada at a health facility" height="220"}
-:::
-::::
 
-::: credit
-Image: Prashanthns, CC BY-SA 3.0, via Wikimedia Commons.
-:::
 
 ::: notes
 Clock: 11.5–13 min (cumulative 13).
 Havaldar 2025: survey of ICU trainees, abstract read. Berkman: observational. Chauhan: not India only.
+:::
+
+## Language, literacy and family: barriers in Indian practice
+
+![](images/n3_wall_painting_immunisation_schedule_kannada.jpg){fig-alt="A wall painting of the immunisation schedule in Kannada at a health facility" .r-stretch}
+
+::: credit
+Image: Prashanthns, CC BY-SA 3.0, via Wikimedia Commons.
 :::
 
 ## Plain language {.smaller}
@@ -559,8 +557,6 @@ Picture slide. No added time (take it from the slide before).
 :::
 
 ## Posters and folk media {.smaller}
-:::: {.columns}
-::: {.column width="62%"}
 - **Posters** (Park): short, simple, changed often; indiscriminate pasting "serves no other useful purpose than covering the wall"
 - A review of 15 studies: **no study** compared posters with other educational methods; knowledge transfer was greatest when posters were combined with other methods [@ilic2013]
 - **Folk theatre**, malaria, Karnataka: knowledge and attitudes improved in exposed people; immediate behaviour change "did not improve as much as expected" (comparison at 2 months, not randomised) [@ghosh2006]
@@ -568,21 +564,27 @@ Picture slide. No added time (take it from the slide before).
 ::: {.callout-note appearance="simple"}
 Indian evidence on folk media is small and uncontrolled. Knowledge changes more easily than behaviour.
 :::
-:::
-::: {.column width="38%"}
-![](images/n3_poppet_show_health_dept_assam_2013.jpg){fig-alt="A puppet show on a health insurance scheme with a crowd of children, Assam, 2013" height="140"}
 
-![](images/n2_poster_leprosy_india_curable.jpg){fig-alt="1950s Indian poster: leprosy is curable, take treatment early" height="140"}
-:::
-::::
-
-::: credit
-Image: PIB, Govt of India, Darrang, Assam, 2013 (GODL-India). Image: Hind Kusht Nivaran Sangh, c.1950s / Wellcome Collection, CC BY 4.0.
-:::
 
 ::: notes
 Clock: 41–42.5 min (cumulative 42.5).
 VERIFY: Ilic 2013 and Ghosh 2006 were abstract-checked only; Ghosh 2006 title and volume not confirmed. No puppet-show evidence was found.
+:::
+
+## Posters and folk media
+
+![](images/n3_poppet_show_health_dept_assam_2013.jpg){fig-alt="A puppet show on a health insurance scheme with a crowd of children, Assam, 2013" .r-stretch}
+
+::: credit
+Image: PIB, Govt of India, Darrang, Assam, 2013 (GODL-India).
+:::
+
+## Posters and folk media
+
+![](images/n2_poster_leprosy_india_curable.jpg){fig-alt="1950s Indian poster: leprosy is curable, take treatment early" .r-stretch}
+
+::: credit
+Image: Hind Kusht Nivaran Sangh, c.1950s / Wellcome Collection, CC BY 4.0.
 :::
 
 ## Mass media campaigns: the evidence {.smaller}
@@ -637,25 +639,26 @@ Picture slide. No added time (take it from the slide before).
 :::
 
 ## Infodemic {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 > "An infodemic is too much information including false or misleading information in digital and physical environments during a disease outbreak."
 
 - It makes it hard for people to find **trustworthy sources** and reliable guidance
 - Misinformation is a risk in itself: it can reduce trust and compliance, and raise vaccine hesitancy
-:::
-::: {.column width="44%"}
-![](images/n3_news_aljazeera_covid_misinformation_india_2020.png){fig-alt="Al Jazeera headline: Misinformation, fake news spark India coronavirus fears" height="200"}
-:::
-::::
 
 ::: credit
-Sources: @who_infodemic; @tangcharoensathien2020; @kisa2024.<br>Image: Al Jazeera, 10 March 2020 (headline screenshot).
+Sources: @who_infodemic; @tangcharoensathien2020; @kisa2024.
 :::
 
 ::: notes
 Clock: 47–48.5 min (cumulative 48.5).
 The scoping review (Kisa 2024) links misinformation to mental health impact, vaccine hesitancy and health care decision-making; scoping review, no effect sizes.
+:::
+
+## Infodemic
+
+![](images/n3_news_aljazeera_covid_misinformation_india_2020.png){fig-alt="Al Jazeera headline: Misinformation, fake news spark India coronavirus fears" .r-stretch}
+
+::: credit
+Image: Al Jazeera, 10 March 2020 (headline screenshot).
 :::
 
 ## WHO framework for managing an infodemic {.smaller}
@@ -696,26 +699,27 @@ Clock: 49.5–51 min (cumulative 51).
 :::
 
 ## India: WhatsApp misinformation {.smaller}
-:::: {.columns}
-::: {.column width="56%"}
 - Web survey of **1,137** WhatsApp users in India: users **aged over 65** were the most vulnerable to COVID-19 misinformation
 - Convenience sample, not representative
 
 [Ask: who in your family forwards messages? What do you do?]{.important}
-:::
-::: {.column width="44%"}
-![](images/n3_news_aljazeera_whatsapp_rumours_2018.png){fig-alt="Al Jazeera headline: In India, WhatsApp stirs up deadly rumours" height="200"}
-:::
-::::
 
 ::: credit
-Source: @bapaye2021.<br>Image: Al Jazeera, 17 July 2018 (headline screenshot). About child-abduction rumours, not COVID.
+Source: @bapaye2021.
 :::
 
 ::: notes
 Clock: 51–52 min (cumulative 52).
 VERIFY author initials in the bib. A second Indian source (Sharma 2022, Cureus, n = 203 health workers, one hospital) is available if needed.
 Show of hands: "Who has corrected a family WhatsApp forward?"
+:::
+
+## India: WhatsApp misinformation
+
+![](images/n3_news_aljazeera_whatsapp_rumours_2018.png){fig-alt="Al Jazeera headline: In India, WhatsApp stirs up deadly rumours" .r-stretch}
+
+::: credit
+Image: Al Jazeera, 17 July 2018 (headline screenshot). About child-abduction rumours, not COVID.
 :::
 
 ## Risk communication for NCDs in India {.smaller}
